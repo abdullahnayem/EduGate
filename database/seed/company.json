@@ -1,0 +1,30 @@
+{
+ "name":"EduGate International","legacyName":"EGI",
+ "tagline":"Building Pathways to International Success",
+ "vision":"Our vision is to transform the study abroad services sector by continuously innovating student support and building strong global connections between institutions, recruiters, and learners.",
+ "mission":"Our mission is to empower students with expert guidance, innovative solutions, and personalized support, while fostering strong partnerships with institutions and recruiters to create seamless, successful global education experiences.",
+ "approach":"We take a student-first, solution-driven approach to international education. By understanding each student's unique goals, strengths, and challenges, we provide personalized guidance throughout their study abroad journey.",
+ "leadershipNote":"Every member of our administrative team has been an international student.",
+ "team":[
+  {"name":"Md Tanvir Hossain","role":"Director & CEO","photoFile":"team-tanvir.png"},
+  {"name":"Iftikhar Alam Shad","role":"Co-founder & Head of Operation","photoFile":"team-ifti.png"},
+  {"name":"Raihan Nadim Reza","role":"Co-founder & Head of Business Development","photoFile":"team-reza.png"}
+ ],
+ "timeline":[
+  {"date":"March 2017","place":"London, UK","title":"Company Founded","text":"We began our journey in the United Kingdom with a mission to simplify and personalize the study abroad experience for students worldwide."},
+  {"date":"May 2020","place":"Tokyo, Japan","title":"New Office Launch","text":"Expanded our global presence by opening a regional office in Tokyo to better support students across Asia."},
+  {"date":"September 2020","place":"Workshops & Seminars","title":"Client-Centered Growth","text":"Hosted a series of international education workshops to improve student engagement and satisfaction, strengthening our service model."},
+  {"date":"June 2022","place":"Strategic Rebranding","title":"Strengthening Our Core","text":"Introduced new tools, technologies, and processes to enhance operational efficiency and provide a better experience for students and partners."}
+ ],
+ "contact":{
+  "headOffice":"113 St. Stephens Road, London E6 1AX, United Kingdom",
+  "phoneUk":"+44 7763 351383",
+  "phoneBd":"+880 167 679 3100",
+  "whatsapp":"8801515670700",
+  "emailInfo":"info@edugateinternational.com",
+  "emailAdmin":"admin@edugateinternational.com",
+  "hours":"Monday to Saturday: 10:00 AM to 6:30 PM; Sunday: Closed",
+  "facebook":"https://www.facebook.com/profile.php?id=61574996021594",
+  "messenger":"https://m.me/61574996021594"
+ }
+}

@@ -1,0 +1,533 @@
+[
+ {
+  "slug": "kobe-international-language-school",
+  "name": "Kobe International Language School",
+  "country": "japan",
+  "website": "https://www.kobe-kg.jp/en/",
+  "locations": [
+   "Shin-Nagata, Sannomiya Nihongo Plaza, and Mikage Nihongo Plaza, Japan."
+  ],
+  "rawLocationText": "Location : Shin-Nagata, Sannomiya Nihongo Plaza, and Mikage Nihongo Plaza, Japan.",
+  "logoFile": "uni-kobe-international-language-school.png",
+  "type": "JapaneseLanguageSchool",
+  "legacyUrl": "https://edugateinternational.com/university/kobe-international-language-school/"
+ },
+ {
+  "slug": "kobe-shinnagata-japanese-language-academy",
+  "name": "Kobe Shinnagata Japanese Language Academy",
+  "country": "japan",
+  "website": "https://ksn-japanese.jp/",
+  "locations": [
+   "Kobe, Japan."
+  ],
+  "rawLocationText": "Location : Kobe, Japan.",
+  "logoFile": "uni-kobe-shinnagata-japanese-language-academy.png",
+  "type": "JapaneseLanguageSchool",
+  "legacyUrl": "https://edugateinternational.com/university/kobe-shinnagata-japanese-language-academy/"
+ },
+ {
+  "slug": "osaka-tourism-business-japanese-school",
+  "name": "Osaka Tourism & Business Japanese Language School",
+  "country": "japan",
+  "website": "https://nihongo.octb.ac.jp/",
+  "locations": [
+   "Nishinari-ku, Osaka. Specifically, the address is 1-7-2 Nagahashi, Nishinari-ku, Osaka, Osaka Prefecture, 557-0024, Japan"
+  ],
+  "rawLocationText": "Location : Nishinari-ku, Osaka. Specifically, the address is 1-7-2 Nagahashi, Nishinari-ku, Osaka, Osaka Prefecture, 557-0024, Japan",
+  "logoFile": "uni-osaka-tourism-business-japanese-school.png",
+  "type": "JapaneseLanguageSchool",
+  "legacyUrl": "https://edugateinternational.com/university/osaka-tourism-business-japanese-school/"
+ },
+ {
+  "slug": "japan-china-language-academy",
+  "name": "Japan – China Language Academy",
+  "country": "japan",
+  "website": "http://jcla-osaka.com/",
+  "locations": [
+   "2-5-19 Terada-cho, Tennoji-ku, Osaka-shi, Osaka 543-0045, Japan.",
+   "Ai Kagawa, Miyuki Bldg. 1-15-18 Okubo, Shinjuku-ku, Tokyo, 169-007, Japan."
+  ],
+  "rawLocationText": "Location 1 : 2-5-19 Terada-cho, Tennoji-ku, Osaka-shi, Osaka 543-0045, Japan.\nLocation 2 : Ai Kagawa, Miyuki Bldg. 1-15-18 Okubo, Shinjuku-ku, Tokyo, 169-007, Japan.",
+  "logoFile": "uni-japan-china-language-academy.jpg",
+  "type": "JapaneseLanguageSchool",
+  "legacyUrl": "https://edugateinternational.com/university/japan-china-language-academy/"
+ },
+ {
+  "slug": "asian-international-japanese-language-school",
+  "name": "Asian International Japanese Language School",
+  "country": "japan",
+  "website": "https://www.aijlschool.com/",
+  "locations": [
+   "Naka Ku, Kotobukicho 1-1-11, Kowa Building 2F, Yokohama, 231-0026, Japan.",
+   "Yawata City, Kyoto, Japan."
+  ],
+  "rawLocationText": "Location 1 : Naka Ku, Kotobukicho 1-1-11, Kowa Building 2F, Yokohama, 231-0026, Japan.\nLocation 2 : Yawata City, Kyoto, Japan.",
+  "logoFile": "uni-asian-international-japanese-language-school.png",
+  "type": "JapaneseLanguageSchool",
+  "legacyUrl": "https://edugateinternational.com/university/asian-international-japanese-language-school/"
+ },
+ {
+  "slug": "the-university-of-law-birmingham-campus",
+  "name": "The University of Law",
+  "country": "uk",
+  "website": "https://law.ac.uk/",
+  "locations": [
+   "Birmingham Campus, Bristol Campus, Leeds Campus, London Bloomsbury Campus, London Moorgate Campus, Manchester Campus, Newcastle University Campus, Nottingham Campus, “Royal Holloway, University of London Campus”, University of Chester Campus, University of East Anglia Campus, University of Exeter Campus, University of Liverpool Campus, University of Reading Campus, University of Sheffield Campus, University of Southampton Campus"
+  ],
+  "rawLocationText": "Location : Birmingham Campus, Bristol Campus, Leeds Campus, London Bloomsbury Campus, London Moorgate Campus, Manchester Campus, Newcastle University Campus, Nottingham Campus, “Royal Holloway, University of London Campus”, University of Chester Campus, University of East Anglia Campus, University of Exeter Campus, University of Liverpool Campus, University of Reading Campus, University of Sheffield Campus, University of Southampton Campus",
+  "logoFile": null,
+  "type": "University",
+  "legacyUrl": "https://edugateinternational.com/university/the-university-of-law-birmingham-campus/"
+ },
+ {
+  "slug": "bpp-university",
+  "name": "BPP University",
+  "country": "uk",
+  "website": "https://bpp.com/",
+  "locations": [
+   "London, England, UK."
+  ],
+  "rawLocationText": "Location : London, England, UK.",
+  "logoFile": null,
+  "type": "University",
+  "legacyUrl": "https://edugateinternational.com/university/bpp-university/"
+ },
+ {
+  "slug": "regent-college-london",
+  "name": "Regent College London",
+  "country": "uk",
+  "website": "https://www.rcl.ac.uk/",
+  "locations": [
+   "London, England, UK."
+  ],
+  "rawLocationText": "Location : London, England, UK.",
+  "logoFile": null,
+  "type": "University",
+  "legacyUrl": "https://edugateinternational.com/university/regent-college-london/"
+ },
+ {
+  "slug": "university-of-greenwich",
+  "name": "University of Greenwich",
+  "country": "uk",
+  "website": "http://gre.ac.uk/",
+  "locations": [
+   "London, England, UK."
+  ],
+  "rawLocationText": "Location : London, England, UK.",
+  "logoFile": null,
+  "type": "University",
+  "legacyUrl": "https://edugateinternational.com/university/university-of-greenwich/"
+ },
+ {
+  "slug": "coventry-university",
+  "name": "Coventry University",
+  "country": "uk",
+  "website": "https://www.coventry.ac.uk/",
+  "locations": [
+   "Birmingham, England, UK.",
+   "London, England, UK."
+  ],
+  "rawLocationText": "Location 1 : Birmingham, England, UK.\nLocation 2 : London, England, UK.",
+  "logoFile": null,
+  "type": "University",
+  "legacyUrl": "https://edugateinternational.com/university/coventry-university/"
+ },
+ {
+  "slug": "anglia-ruskin-university-london",
+  "name": "Anglia Ruskin University London",
+  "country": "uk",
+  "website": "https://aru.ac.uk/",
+  "locations": [
+   "London, England, UK."
+  ],
+  "rawLocationText": "Location : London, England, UK.",
+  "logoFile": null,
+  "type": "University",
+  "legacyUrl": "https://edugateinternational.com/university/anglia-ruskin-university-london/"
+ },
+ {
+  "slug": "university-of-gloucestershire",
+  "name": "University of Gloucestershire",
+  "country": "uk",
+  "website": "https://glos.ac.uk/",
+  "locations": [
+   "Cheltenham, England, UK."
+  ],
+  "rawLocationText": "Location : Cheltenham, England, UK.",
+  "logoFile": null,
+  "type": "University",
+  "legacyUrl": "https://edugateinternational.com/university/university-of-gloucestershire/"
+ },
+ {
+  "slug": "birmingham-city-university",
+  "name": "Birmingham City University",
+  "country": "uk",
+  "website": "https://bcu.ac.uk/",
+  "locations": [
+   "Birmingham, England, UK."
+  ],
+  "rawLocationText": "Location : Birmingham, England, UK.",
+  "logoFile": null,
+  "type": "University",
+  "legacyUrl": "https://edugateinternational.com/university/birmingham-city-university/"
+ },
+ {
+  "slug": "canterbury-christ-church-university",
+  "name": "Canterbury Christ Church University",
+  "country": "uk",
+  "website": "http://canterbury.ac.uk/",
+  "locations": [
+   "Canterbury, England, UK."
+  ],
+  "rawLocationText": "Location : Canterbury, England, UK.",
+  "logoFile": null,
+  "type": "University",
+  "legacyUrl": "https://edugateinternational.com/university/canterbury-christ-church-university/"
+ },
+ {
+  "slug": "london-metropolitan-university",
+  "name": "London Metropolitan University",
+  "country": "uk",
+  "website": "http://londonmet.ac.uk/",
+  "locations": [
+   "London, England, UK."
+  ],
+  "rawLocationText": "Location : London, England, UK.",
+  "logoFile": null,
+  "type": "University",
+  "legacyUrl": "https://edugateinternational.com/university/london-metropolitan-university/"
+ },
+ {
+  "slug": "london-south-bank-university",
+  "name": "London South Bank University",
+  "country": "uk",
+  "website": "https://lsbu.ac.uk/",
+  "locations": [
+   "London, England, UK."
+  ],
+  "rawLocationText": "Location : London, England, UK.",
+  "logoFile": null,
+  "type": "University",
+  "legacyUrl": "https://edugateinternational.com/university/london-south-bank-university/"
+ },
+ {
+  "slug": "de-montfort-university",
+  "name": "De Montfort University",
+  "country": "uk",
+  "website": "http://dmu.ac.uk/",
+  "locations": [
+   "Leicester, England, UK."
+  ],
+  "rawLocationText": "Location : Leicester, England, UK.",
+  "logoFile": null,
+  "type": "University",
+  "legacyUrl": "https://edugateinternational.com/university/de-montfort-university/"
+ },
+ {
+  "slug": "regents-university-london",
+  "name": "Regent’s University London",
+  "country": "uk",
+  "website": "http://regents.ac.uk/",
+  "locations": [
+   "London, England, UK."
+  ],
+  "rawLocationText": "Location : London, England, UK.",
+  "logoFile": null,
+  "type": "University",
+  "legacyUrl": "https://edugateinternational.com/university/regents-university-london/"
+ },
+ {
+  "slug": "ravensbourne-university-london",
+  "name": "Ravensbourne University London",
+  "country": "uk",
+  "website": "https://ravensbourne.ac.uk/",
+  "locations": [
+   "London, England, UK."
+  ],
+  "rawLocationText": "Location : London, England, UK.",
+  "logoFile": null,
+  "type": "University",
+  "legacyUrl": "https://edugateinternational.com/university/ravensbourne-university-london/"
+ },
+ {
+  "slug": "arts-university-plymouth",
+  "name": "Arts University Plymouth",
+  "country": "uk",
+  "website": "https://www.aup.ac.uk/",
+  "locations": [
+   "Plymouth, England, UK."
+  ],
+  "rawLocationText": "Location : Plymouth, England, UK.",
+  "logoFile": null,
+  "type": "University",
+  "legacyUrl": "https://edugateinternational.com/university/arts-university-plymouth/"
+ },
+ {
+  "slug": "university-of-suffolk-london",
+  "name": "University of Suffolk London",
+  "country": "uk",
+  "website": "https://uos.ac.uk/",
+  "locations": [
+   "London, England, UK."
+  ],
+  "rawLocationText": "Location : London, England, UK.",
+  "logoFile": null,
+  "type": "University",
+  "legacyUrl": "https://edugateinternational.com/university/university-of-suffolk-london/"
+ },
+ {
+  "slug": "university-of-chester",
+  "name": "University of Chester",
+  "country": "uk",
+  "website": "https://chester.ac.uk/",
+  "locations": [
+   "Chester, England, UK."
+  ],
+  "rawLocationText": "Location : Chester, England, UK.",
+  "logoFile": null,
+  "type": "University",
+  "legacyUrl": "https://edugateinternational.com/university/university-of-chester/"
+ },
+ {
+  "slug": "aston-university",
+  "name": "Aston University",
+  "country": "uk",
+  "website": "https://aston.ac.uk/",
+  "locations": [
+   "Birmingham, England, UK."
+  ],
+  "rawLocationText": "Location : Birmingham, England, UK.",
+  "logoFile": null,
+  "type": "University",
+  "legacyUrl": "https://edugateinternational.com/university/aston-university/"
+ },
+ {
+  "slug": "richmond-american-university",
+  "name": "Richmond American University",
+  "country": "uk",
+  "website": "https://richmond.ac.uk/",
+  "locations": [
+   "London, England, UK."
+  ],
+  "rawLocationText": "Location : London, England, UK.",
+  "logoFile": null,
+  "type": "University",
+  "legacyUrl": "https://edugateinternational.com/university/richmond-american-university/"
+ },
+ {
+  "slug": "university-for-the-creative-arts",
+  "name": "University for the Creative Arts",
+  "country": "uk",
+  "website": "http://uca.ac.uk/",
+  "locations": [
+   "Kent, England, UK.",
+   "Surrey, England, UK."
+  ],
+  "rawLocationText": "Location 1 : Kent, England, UK.\nLocation 2 : Surrey, England, UK.",
+  "logoFile": null,
+  "type": "University",
+  "legacyUrl": "https://edugateinternational.com/university/university-for-the-creative-arts/"
+ },
+ {
+  "slug": "university-of-bedfordshire",
+  "name": "University of Bedfordshire",
+  "country": "uk",
+  "website": "https://www.beds.ac.uk/",
+  "locations": [
+   "Luton, England, UK."
+  ],
+  "rawLocationText": "Location : Luton, England, UK.",
+  "logoFile": null,
+  "type": "University",
+  "legacyUrl": "https://edugateinternational.com/university/university-of-bedfordshire/"
+ },
+ {
+  "slug": "buckinghamshire-new-university",
+  "name": "Buckinghamshire New University",
+  "country": "uk",
+  "website": "https://bucks.ac.uk/",
+  "locations": [
+   "Buckinghamshire, England, UK."
+  ],
+  "rawLocationText": "Location : Buckinghamshire, England, UK.",
+  "logoFile": null,
+  "type": "University",
+  "legacyUrl": "https://edugateinternational.com/university/buckinghamshire-new-university/"
+ },
+ {
+  "slug": "university-of-wales-trinity-saint-david",
+  "name": "University of Wales Trinity Saint David",
+  "country": "uk",
+  "website": "https://uwtsd.ac.uk/",
+  "locations": [
+   "Birmingham, England, UK.",
+   "London, England, UK.",
+   "Wales, UK."
+  ],
+  "rawLocationText": "Location 1 : Birmingham, England, UK.\nLocation 2 : London, England, UK.\nLocation 3 : Wales, UK.",
+  "logoFile": null,
+  "type": "University",
+  "legacyUrl": "https://edugateinternational.com/university/university-of-wales-trinity-saint-david/"
+ },
+ {
+  "slug": "aberystwyth-university",
+  "name": "Aberystwyth University",
+  "country": "uk",
+  "website": "https://aber.ac.uk/",
+  "locations": [
+   "Wales, UK."
+  ],
+  "rawLocationText": "Location : Wales, UK.",
+  "logoFile": null,
+  "type": "University",
+  "legacyUrl": "https://edugateinternational.com/university/aberystwyth-university/"
+ },
+ {
+  "slug": "wrexham-university",
+  "name": "Wrexham University",
+  "country": "uk",
+  "website": "http://wrexham.ac.uk/",
+  "locations": [
+   "Wales, UK."
+  ],
+  "rawLocationText": "Location : Wales, UK.",
+  "logoFile": null,
+  "type": "University",
+  "legacyUrl": "https://edugateinternational.com/university/wrexham-university/"
+ },
+ {
+  "slug": "university-of-sunderland",
+  "name": "University of Sunderland",
+  "country": "uk",
+  "website": "https://sunderland.ac.uk/",
+  "locations": [
+   "London, England, UK.",
+   "Sunderland, England, UK."
+  ],
+  "rawLocationText": "Location 1 : London, England, UK.\nLocation 2 : Sunderland, England, UK.",
+  "logoFile": null,
+  "type": "University",
+  "legacyUrl": "https://edugateinternational.com/university/university-of-sunderland/"
+ },
+ {
+  "slug": "qa-higher-education",
+  "name": "QA Higher Education(QAHE)",
+  "country": "uk",
+  "website": "https://qahighereducation.com/",
+  "locations": [
+   "Northumbria University London Campus, London, England, UK.",
+   "Northumbria University City Campus, Newcastle upon Tyne, England, UK.",
+   "Ulster University Rosebery Avenue Campus, London, England, UK.",
+   "Ulster University Louisa Ryland House Campus, Birmingham, England, UK.",
+   "Ulster University Manchester Campus, Manchester, England, UK."
+  ],
+  "rawLocationText": "Location 1 : Northumbria University London Campus, London, England, UK.\nLocation 2 : Northumbria University City Campus, Newcastle upon Tyne, England, UK.\nLocation 3 : Ulster University Rosebery Avenue Campus, London, England, UK.\nLocation 4 : Ulster University Louisa Ryland House Campus, Birmingham, England, UK.\nLocation 5 : Ulster University Manchester Campus, Manchester, England, UK.",
+  "logoFile": null,
+  "type": "University",
+  "legacyUrl": "https://edugateinternational.com/university/qa-higher-education/"
+ },
+ {
+  "slug": "cardiff-metropolitan-university",
+  "name": "Cardiff Metropolitan University",
+  "country": "uk",
+  "website": "https://cardiffmet.ac.uk/",
+  "locations": [
+   "Cardiff, Wales, UK."
+  ],
+  "rawLocationText": "Location : Cardiff, Wales, UK.",
+  "logoFile": null,
+  "type": "University",
+  "legacyUrl": "https://edugateinternational.com/university/cardiff-metropolitan-university/"
+ },
+ {
+  "slug": "university-of-roehampton-london",
+  "name": "University of Roehampton London",
+  "country": "uk",
+  "website": "https://roehampton.ac.uk/",
+  "locations": [
+   "London, England, UK."
+  ],
+  "rawLocationText": "Location : London, England, UK.",
+  "logoFile": null,
+  "type": "University",
+  "legacyUrl": "https://edugateinternational.com/university/university-of-roehampton-london/"
+ },
+ {
+  "slug": "university-of-wolverhampton",
+  "name": "University of Wolverhampton",
+  "country": "uk",
+  "website": "https://wlv.ac.uk/",
+  "locations": [
+   "London, England, UK."
+  ],
+  "rawLocationText": "Location : London, England, UK.",
+  "logoFile": null,
+  "type": "University",
+  "legacyUrl": "https://edugateinternational.com/university/university-of-wolverhampton/"
+ },
+ {
+  "slug": "university-of-brighton",
+  "name": "University of Brighton",
+  "country": "uk",
+  "website": "https://www.brighton.ac.uk/",
+  "locations": [
+   "Brighton, England, UK."
+  ],
+  "rawLocationText": "Location : Brighton, England, UK.",
+  "logoFile": null,
+  "type": "University",
+  "legacyUrl": "https://edugateinternational.com/university/university-of-brighton/"
+ },
+ {
+  "slug": "university-of-bradford",
+  "name": "University of Bradford",
+  "country": "uk",
+  "website": "https://bradford.ac.uk/",
+  "locations": [
+   "Bradford, England, UK."
+  ],
+  "rawLocationText": "Location : Bradford, England, UK.",
+  "logoFile": null,
+  "type": "University",
+  "legacyUrl": "https://edugateinternational.com/university/university-of-bradford/"
+ },
+ {
+  "slug": "falmouth-university",
+  "name": "Falmouth University",
+  "country": "uk",
+  "website": "https://www.falmouth.ac.uk/",
+  "locations": [
+   "Cornwall, England, UK."
+  ],
+  "rawLocationText": "Location : Cornwall, England, UK.",
+  "logoFile": null,
+  "type": "University",
+  "legacyUrl": "https://edugateinternational.com/university/falmouth-university/"
+ },
+ {
+  "slug": "bishop-grosseteste-university",
+  "name": "Bishop Grosseteste University",
+  "country": "uk",
+  "website": "https://www.bgu.ac.uk/",
+  "locations": [
+   "Lincion, England, UK."
+  ],
+  "rawLocationText": "Location 1 : Lincion, England, UK.",
+  "logoFile": null,
+  "type": "University",
+  "legacyUrl": "https://edugateinternational.com/university/bishop-grosseteste-university/"
+ },
+ {
+  "slug": "abertay-university",
+  "name": "Abertay University",
+  "country": "uk",
+  "website": "https://www.abertay.ac.uk/",
+  "locations": [
+   "Scotland, UK."
+  ],
+  "rawLocationText": "Location : Scotland, UK.",
+  "logoFile": null,
+  "type": "University",
+  "legacyUrl": "https://edugateinternational.com/university/abertay-university/"
+ }
+]

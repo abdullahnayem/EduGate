@@ -1,0 +1,19 @@
+# HTTP-only profile: local development, CI and the first boot before certificates exist.
+# Do NOT serve real traffic with this profile — use NGINX_MODE=https in production.
+upstream edugate_api   { server api:8080;   keepalive 16; }
+upstream edugate_web   { server web:3000;   keepalive 16; }
+upstream edugate_admin { server admin:3001; keepalive 16; }
+
+server {
+  listen 80 default_server;
+  server_name ${PUBLIC_DOMAIN} www.${PUBLIC_DOMAIN} localhost _;
+  location /.well-known/acme-challenge/ { root /var/www/certbot; }
+  include /etc/nginx/snippets/public-locations.inc;
+}
+
+server {
+  listen 80;
+  server_name ${ADMIN_DOMAIN};
+  location /.well-known/acme-challenge/ { root /var/www/certbot; }
+  include /etc/nginx/snippets/admin-locations.inc;
+}

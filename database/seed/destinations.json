@@ -1,0 +1,538 @@
+[
+  {
+    "country": "UK",
+    "slug": "study-in-uk",
+    "name": "Study in the United Kingdom",
+    "tagline": "Plan your UK study journey with clear, official-source guidance",
+    "summary": "A plain-English guide for Bangladeshi students and parents on studying in the UK: courses, UCAS, English tests, Student visa money rules, TB test, health surcharge and the Graduate visa. Based on official sources.",
+    "themeColor": "#0B1F4B",
+    "sections": [
+      {
+        "key": "introduction",
+        "title": "Introduction to studying in the UK",
+        "contentHtml": "<p>The United Kingdom is made up of England, Scotland, Wales and Northern Ireland. Most international students who want to study a further or higher education course there apply for a Student visa. The UK government says this visa is for people aged 16 or over who have been offered a place by a licensed student sponsor, have enough money to support themselves and pay for the course, and can speak, read, write and understand English.</p>\n<p>This guide explains the main steps for Bangladeshi students and parents: choosing a course, applying, preparing visa documents and understanding costs. Figures were read on official pages in December 2026 and may change, so always check the <a href=\"https://www.gov.uk/student-visa\">official GOV.UK Student visa page</a> before you decide or pay anything.</p>\n<p>No adviser or agent can guarantee admission or a visa. Universities decide admission, and UK Visas and Immigration decides visa applications.</p>",
+        "officialSourceUrl": "https://www.gov.uk/student-visa",
+        "lastVerifiedOn": "2026-12-10"
+      },
+      {
+        "key": "benefits",
+        "title": "Why consider the UK",
+        "contentHtml": "<p>The UK admissions service UCAS says UK higher education offers tens of thousands of course options across more than 380 higher education providers in the four nations of the UK. UCAS also says over 430,000 international students study in the UK each year, from over 180 countries.</p>\n<p>Points many Bangladeshi families consider:</p>\n<ul>\n<li>A wide choice of subjects, universities and locations, from big cities to smaller towns.</li>\n<li>Student support: UCAS says most universities run activities to help international students settle in.</li>\n<li>A possible route to work after study through the Graduate visa, if you meet the rules (see the Graduate Route section).</li>\n</ul>\n<p>Whether the UK suits you depends on your course, budget and goals. Read the <a href=\"https://www.ucas.com/international\">UCAS international pages</a> and the <a href=\"https://www.ucas.com/postgraduate/international-students\">UCAS postgraduate guide for international students</a>, then compare several universities.</p>",
+        "officialSourceUrl": "https://www.ucas.com/international",
+        "lastVerifiedOn": "2026-12-10"
+      },
+      {
+        "key": "education-system",
+        "title": "How UK qualifications are organised",
+        "contentHtml": "<p>For Student visa purposes the UK government refers to the Regulated Qualifications Framework (RQF). Its guidance says you can study a full-time course at degree level or above (RQF levels 6, 7 or 8), or a full-time course below degree level (RQF levels 3, 4 or 5) with at least 15 hours a week of organised daytime study. Part-time study is only allowed above degree level (RQF level 7 or above).</p>\n<p>Degree-level and above courses typically include bachelor's, master's and doctoral degrees. Ask each university which RQF level your course is.</p>\n<p>Your course must be with a licensed student sponsor. After the provider offers you a place, it sends you a reference number called a Confirmation of Acceptance for Studies (CAS). You need an unconditional offer and a CAS before you can apply for the visa.</p>\n<p>Read the full rules on the <a href=\"https://www.gov.uk/student-visa/course\">GOV.UK Your course page</a>.</p>",
+        "officialSourceUrl": "https://www.gov.uk/student-visa/course",
+        "lastVerifiedOn": "2026-12-10"
+      },
+      {
+        "key": "popular-courses",
+        "title": "Choosing a course",
+        "contentHtml": "<p>UCAS says there are hundreds of universities and colleges in the UK with different subject specialisms, and advises students to look for the course that suits them rather than simply choosing a famous university. We do not publish rankings or 'most popular' lists here because we could not verify them from an official source.</p>\n<p>A practical way to build a shortlist:</p>\n<ol>\n<li>Write down the subjects you enjoy and the career you hope to follow.</li>\n<li>Use the UCAS course search to compare course content, entry requirements and locations.</li>\n<li>Check that the course is full-time at degree level or above (or meets the below-degree rules) and is offered by a licensed student sponsor, because this affects Student visa eligibility.</li>\n<li>For a master's or above, ask whether an ATAS certificate is needed. GOV.UK says some courses and nationalities require one.</li>\n</ol>\n<p>See the <a href=\"https://www.ucas.com/international/international-students/studying-in-the-uk\">UCAS guide to studying in the UK</a>.</p>",
+        "officialSourceUrl": "https://www.ucas.com/international/international-students/studying-in-the-uk",
+        "lastVerifiedOn": "2026-12-10"
+      },
+      {
+        "key": "undergraduate",
+        "title": "Undergraduate study",
+        "contentHtml": "<p>Undergraduate applications to UK universities are usually made through UCAS. UCAS's published dates for 2027 entry include: applications opened on 12 May 2026; completed applications could be sent from 1 September 2026; the equal consideration date for most courses is 13 January 2027 (18:00 UK time); and the final date for 2027 entry is 23 September 2027. An earlier date, 15 October 2026, applied to Oxford, Cambridge and most medicine, dentistry and veterinary courses. That date has already passed at the time of writing (10 December 2026).</p>\n<p>You can have five choices in total. UCAS says many universities keep accepting international applications later in the year, but you should ask the university first, especially for very competitive courses.</p>\n<p>Universities set their own entry requirements, so ask each one which of your qualifications it accepts and what results it expects. Always check the <a href=\"https://www.ucas.com/applying/applying-to-university/dates-and-deadlines-for-uni-applications\">UCAS dates and deadlines page</a>.</p>",
+        "officialSourceUrl": "https://www.ucas.com/applying/applying-to-university/dates-and-deadlines-for-uni-applications",
+        "lastVerifiedOn": "2026-12-10"
+      },
+      {
+        "key": "postgraduate",
+        "title": "Postgraduate study",
+        "contentHtml": "<p>UCAS says over 45% of international students in the UK are here to complete a postgraduate degree. Postgraduate applications are normally made on each university's own course page and process, so check the deadlines and documents for every course you like.</p>\n<p>Things to check:</p>\n<ul>\n<li>ATAS: GOV.UK says if you are doing a master's degree or above you may need an Academic Technology Approval Scheme certificate.</li>\n<li>Family members: GOV.UK says partners and children can only come with certain students. On a postgraduate course starting on or after 1 January 2024 this is limited to PhD or other doctorate courses and research-based higher degrees. Government-sponsored students on courses longer than 6 months may also bring dependants.</li>\n<li>Funding: Chevening funds one-year master's degrees for eligible applicants (see the Scholarships section).</li>\n</ul>\n<p>Read the <a href=\"https://www.ucas.com/postgraduate/international-students\">UCAS postgraduate guide</a> and the <a href=\"https://www.gov.uk/student-visa/family-members\">GOV.UK family members page</a>.</p>",
+        "officialSourceUrl": "https://www.ucas.com/postgraduate/international-students",
+        "lastVerifiedOn": "2026-12-10"
+      },
+      {
+        "key": "admission-requirements",
+        "title": "Admission requirements",
+        "contentHtml": "<p>UCAS explains that entry requirements are formal criteria you must meet to be considered for a course, and that universities and colleges set their own for each course. Some may also invite you to an interview or ask you to submit your work.</p>\n<p>For Bangladeshi applicants this means you should:</p>\n<ul>\n<li>Read the entry requirements section of every course page you are interested in.</li>\n<li>Ask the university's international admissions team how it treats your Bangladeshi qualifications and what grades it expects.</li>\n<li>Prepare your passport, transcripts and English test evidence early. UCAS says you can add your passport number to your application.</li>\n</ul>\n<p>For the visa, GOV.UK says you must have an unconditional offer from a licensed student sponsor, shown by your CAS, and you must provide a passport and the CAS. You may also need proof of funds, an ATAS certificate, parental consent if under 18, and TB test results.</p>\n<p>See <a href=\"https://www.ucas.com/international/international-students/studying-in-the-uk\">UCAS: entry requirements</a> and <a href=\"https://www.gov.uk/student-visa/documents-you-must-provide\">GOV.UK: documents you need</a>.</p>",
+        "officialSourceUrl": "https://www.ucas.com/international/international-students/studying-in-the-uk",
+        "lastVerifiedOn": "2026-12-10"
+      },
+      {
+        "key": "english-requirements",
+        "title": "English language requirements",
+        "contentHtml": "<p>GOV.UK says you will usually need to prove your English when you apply for a Student visa. Bangladesh does not appear in the list of countries and territories on that page whose nationals are exempt, so Bangladeshi applicants should expect to prove English unless another route applies, such as a previous visa application where English was proved, or a qualification assessed by Ecctis as equivalent to a UK bachelor's degree or higher and taught in English.</p>\n<p>Most applicants pass a Secure English Language Test (SELT) from an approved provider. The level is equivalent to CEFR B2 for degree level or above and CEFR B1 below degree level. If you study at degree level or above, your higher education provider can assess your English itself, but it must still be equivalent to B2 and may be a different test.</p>\n<p>Universities and courses often ask for particular scores, so check each course page. UCAS says many universities offer pre-sessional English programmes.</p>\n<p>See <a href=\"https://www.gov.uk/student-visa/knowledge-of-english\">GOV.UK: Knowledge of English</a> and the <a href=\"https://www.ucas.com/international/international-students/applying-to-university-as-an-international-student/english-language-tests-elts\">UCAS English tests page</a>.</p>",
+        "officialSourceUrl": "https://www.gov.uk/student-visa/knowledge-of-english",
+        "lastVerifiedOn": "2026-12-10"
+      },
+      {
+        "key": "tuition-fees",
+        "title": "Tuition fees",
+        "contentHtml": "<p>Tuition fees for international students differ by university and by course. We do not give a fee range because we could not verify one from an official source. Find the fee on each university's course page and ask the admissions team what is included.</p>\n<p>What GOV.UK says matters for the visa: you need enough money to pay for your course for one academic year (up to 9 months), and the amount you must pay is shown on your Confirmation of Acceptance for Studies (CAS). If you have a student loan or financial sponsorship, you must provide evidence from the loan or sponsorship company.</p>\n<p>Tips for parents:</p>\n<ul>\n<li>Ask for the fee amount, deposit, payment dates and refund conditions in writing.</li>\n<li>Use the UCAS pages on <a href=\"https://www.ucas.com/international/international-students/financial-information-for-international-students\">financial information for international students</a> to plan living costs as well.</li>\n<li>Check scholarship options before committing (see the Scholarships section).</li>\n</ul>\n<p>Rules and amounts are on <a href=\"https://www.gov.uk/student-visa/money\">GOV.UK: Money you need</a>.</p>",
+        "officialSourceUrl": "https://www.gov.uk/student-visa/money",
+        "lastVerifiedOn": "2026-12-10"
+      },
+      {
+        "key": "scholarships",
+        "title": "Scholarships",
+        "contentHtml": "<p>Chevening is the UK Government's international scholarships programme, funded by the Foreign, Commonwealth and Development Office and partner organisations. Chevening describes its scholarships as fully funded one-year master's degrees in the UK. Chevening has a page for Bangladesh. At the time of reading (December 2026) it said applications for 2027-2028 were closed and told applicants to follow Chevening's channels for the next opening.</p>\n<p>Chevening's published eligibility includes:</p>\n<ul>\n<li>Being a citizen of a Chevening-eligible country and committing to return to your home country for at least two years after the scholarship.</li>\n<li>At least two years (2,800 hours) of work experience after your undergraduate degree.</li>\n<li>An undergraduate degree that qualifies you for a UK master's, and applying to three eligible UK courses with an unconditional offer from at least one by the deadline.</li>\n</ul>\n<p>Selection is competitive and subject to Chevening's decision. Check the <a href=\"https://www.chevening.org/scholarship/bangladesh/\">Chevening Bangladesh page</a> and the <a href=\"https://www.chevening.org/resource-hub/guidance/eligibility/\">eligibility criteria</a>. UCAS also has a scholarship search for other funding; always confirm eligibility with the funder.</p>",
+        "officialSourceUrl": "https://www.chevening.org/scholarship/bangladesh/",
+        "lastVerifiedOn": "2026-12-10"
+      },
+      {
+        "key": "application-process",
+        "title": "Application process step by step",
+        "contentHtml": "<ol>\n<li>Research courses and check entry and English requirements.</li>\n<li>Apply. Undergraduate applications normally go through UCAS (see the Undergraduate section); for postgraduate study follow each university's process.</li>\n<li>Receive and reply to offers. You need an unconditional offer before the university can issue a Confirmation of Acceptance for Studies (CAS).</li>\n<li>Gather documents: passport, CAS, proof of funds, English evidence, TB test certificate if required, and any others in the GOV.UK list.</li>\n<li>Apply online for the Student visa. GOV.UK says you can apply from outside the UK up to 6 months before your course starts and within 6 months of receiving your CAS.</li>\n<li>Prove your identity: either with the UK Immigration ID Check app or by giving fingerprints and a photo at a visa application centre.</li>\n<li>Wait for the decision. GOV.UK says you will usually get a decision within 3 weeks if applying from outside the UK.</li>\n</ol>\n<p>If successful you receive an eVisa through a UKVI account. You can usually travel up to 1 month before the start date if your course is longer than 6 months. See <a href=\"https://www.gov.uk/student-visa/apply-online\">GOV.UK: Apply online</a>.</p>",
+        "officialSourceUrl": "https://www.gov.uk/student-visa/apply-online",
+        "lastVerifiedOn": "2026-12-10"
+      },
+      {
+        "key": "visa-guidance",
+        "title": "Student visa guidance",
+        "contentHtml": "<p>Facts read on GOV.UK in December 2026 (always check the current page):</p>\n<ul>\n<li>Fee: 558 pounds sterling to apply from outside the UK; the healthcare surcharge is paid separately as part of the application.</li>\n<li>Decision: usually within 3 weeks from outside the UK. You may be able to pay for a faster decision.</li>\n<li>Length of stay: if you are 18 or over and your course is at degree level, you can usually stay up to 5 years; below degree level, usually up to 2 years.</li>\n<li>Visa centre appointments: most centres offer free appointments within 5 working days; in some places a standard appointment costs 76.50 pounds. You may have to travel to a centre, possibly in another country.</li>\n<li>Restrictions: you cannot claim public funds, be self-employed or work in certain jobs such as a professional sportsperson or coach.</li>\n</ul>\n<p>Breaking visa conditions may stop you returning to the UK. Immigration decisions are made solely by the UK authorities, and no one can promise an outcome. Start with the <a href=\"https://www.gov.uk/student-visa\">GOV.UK Student visa page</a>.</p>",
+        "officialSourceUrl": "https://www.gov.uk/student-visa",
+        "lastVerifiedOn": "2026-12-10"
+      },
+      {
+        "key": "financial-requirements",
+        "title": "Money you need to show",
+        "contentHtml": "<p>GOV.UK says you must have enough money to pay for your course and to support yourself. At the time of reading (December 2026):</p>\n<ul>\n<li>Course fee: enough to pay for 1 academic year (up to 9 months), as shown on your CAS.</li>\n<li>Living costs: 1,570 pounds per month (up to 9 months) for courses in London, or 1,203 pounds per month (up to 9 months) for courses outside London. London means the City of London and the 32 London boroughs.</li>\n<li>Partner or child: extra money for each family member you bring, if you are eligible to bring them.</li>\n</ul>\n<p>You must have the money for at least 28 days in a row, and the end date of that 28-day period must be within 31 days of your application date. Bangladesh is not on the GOV.UK list of nationalities exempt from showing living-cost money, so plan to show it.</p>\n<p>If a loan or sponsor is paying, you need evidence from them. Read the GOV.UK finance guidance carefully before you move or deposit money, and see <a href=\"https://www.gov.uk/student-visa/money\">Money you need</a>.</p>",
+        "officialSourceUrl": "https://www.gov.uk/student-visa/money",
+        "lastVerifiedOn": "2026-12-10"
+      },
+      {
+        "key": "accommodation",
+        "title": "Accommodation",
+        "contentHtml": "<p>UCAS publishes a guide to accommodation for international students covering your rights and responsibilities when renting, what you might pay and where to find a place. Its postgraduate pages say options range from university halls to shared houses and advise looking at both university and private student accommodation. We do not quote rents because we could not verify a current official figure.</p>\n<p>Practical steps:</p>\n<ul>\n<li>Ask your university's international office what accommodation it offers and how to apply early.</li>\n<li>Compare total monthly cost including bills, deposit and travel to campus.</li>\n<li>Read any contract carefully and keep copies.</li>\n<li>Be cautious about sending money for a property you have not seen, and check the landlord or agent is genuine.</li>\n<li>Budget for your first weeks in case you arrive before your room is ready. GOV.UK says you can arrive up to 1 month before a course longer than 6 months.</li>\n</ul>\n<p>See the <a href=\"https://www.ucas.com/international/international-students/studying-in-the-uk\">UCAS guide to studying in the UK</a>.</p>",
+        "officialSourceUrl": "https://www.ucas.com/international/international-students/studying-in-the-uk",
+        "lastVerifiedOn": "2026-12-10"
+      },
+      {
+        "key": "student-life",
+        "title": "Student life and working while you study",
+        "contentHtml": "<p>UCAS says life as a UK student may involve new ways of living, studying and socialising. UK universities offer support services, and UCAS has guides on costs and budgeting, safety and adjusting to life in the UK.</p>\n<p>Working rules on a Student visa (from Home Office caseworker guidance, December 2026):</p>\n<ul>\n<li>Full-time degree-level or above course at a higher education provider with a track record of compliance: part-time work up to 20 hours a week in term-time, and full-time during vacations.</li>\n<li>Full-time course below degree level at such a provider: up to 10 hours a week in term-time and full-time during vacations.</li>\n<li>Other sponsors or part-time courses: generally no work other than permitted placements.</li>\n<li>Voluntary work counts towards your hours limit. You cannot be self-employed.</li>\n</ul>\n<p>Your visa decision will list your exact conditions, so follow those. Do not rely on part-time work to pay your fees or core living costs. See the <a href=\"https://www.gov.uk/government/publications/student-route-caseworker-guidance/student-and-child-student\">Student route guidance</a>.</p>",
+        "officialSourceUrl": "https://www.gov.uk/government/publications/student-route-caseworker-guidance/student-and-child-student",
+        "lastVerifiedOn": "2026-12-10"
+      },
+      {
+        "key": "post-study-opportunities",
+        "title": "After your studies",
+        "contentHtml": "<p>What happens after your course depends on your visa and your situation, and no result is guaranteed. Options described on GOV.UK include:</p>\n<ul>\n<li>The Graduate visa, which lets you stay in the UK after successfully completing an eligible course (see the next section).</li>\n<li>Extending your Student visa to continue studying, for example at a higher academic level, if you meet the rules.</li>\n<li>Switching to another visa, such as a Skilled Worker visa, if you are eligible. GOV.UK says you cannot extend a Graduate visa, but you may be able to switch to a different visa.</li>\n</ul>\n<p>UCAS also has guidance on part-time jobs and careers while studying. Employers decide who they hire, and visa rules for work routes change, so check GOV.UK's tool for other visas to stay in the UK before making plans, particularly before spending family money on a course because of a hoped-for job.</p>\n<p>Start at <a href=\"https://www.gov.uk/graduate-visa\">GOV.UK: Graduate visa</a> and <a href=\"https://www.gov.uk/student-visa\">Student visa</a>.</p>",
+        "officialSourceUrl": "https://www.gov.uk/graduate-visa",
+        "lastVerifiedOn": "2026-12-10"
+      },
+      {
+        "key": "graduate-route",
+        "title": "Graduate Route (Graduate visa)",
+        "contentHtml": "<p>GOV.UK says a Graduate visa gives permission to stay in the UK for at least 18 months after successfully completing an eligible course. At the time of reading (10 December 2026), it lasts:</p>\n<ul>\n<li>2 years if you apply on or before 31 December 2026.</li>\n<li>18 months if you apply on or after 1 January 2027. Most students starting a course now would apply after that date, but check the current page.</li>\n<li>3 years for a PhD or other doctoral qualification.</li>\n</ul>\n<p>You must be in the UK when you apply, hold a Student visa, and apply before it expires. Your provider must be a licensed sponsor with a track record of compliance and must tell the Home Office you completed your course. You generally need a UK bachelor's, master's or PhD (some other courses count) and must have studied in the UK for at least 12 months, or the full course if shorter.</p>\n<p>The application fee is 937 pounds and the healthcare surcharge is usually 1,035 pounds per year. A decision usually comes within 8 weeks. You can work in most jobs, look for work or be self-employed, but cannot extend this visa. Details: <a href=\"https://www.gov.uk/graduate-visa\">GOV.UK Graduate visa</a>.</p>",
+        "officialSourceUrl": "https://www.gov.uk/graduate-visa",
+        "lastVerifiedOn": "2026-12-10"
+      },
+      {
+        "key": "health-surcharge-and-tb-test",
+        "title": "Health surcharge and TB test",
+        "contentHtml": "<p><strong>Immigration Health Surcharge (IHS).</strong> GOV.UK says you pay the surcharge as part of your Student visa application. At the time of reading it is 776 pounds per year for students and their dependants, for example 1,552 pounds for a 2-year visa. For visas over 6 months but under a year you pay a full year. Once paid, you can use the NHS free of charge from the date your visa starts, though you still pay for some services such as prescriptions, dental treatment and eye tests. See <a href=\"https://www.gov.uk/healthcare-immigration-application/how-much-pay\">how much you pay</a>.</p>\n<p><strong>TB test.</strong> GOV.UK lists Bangladesh among the countries where a tuberculosis test is needed. You need one if you are coming to the UK for 6 months or more, have lived in a listed country for 6 months or more, and lived there within the last 6 months.</p>\n<ul>\n<li>The test is a chest x-ray at a Home Office-approved clinic.</li>\n<li>If clear, you get a certificate valid for 6 months from the x-ray date. Include it with your visa application.</li>\n</ul>\n<p>Check the <a href=\"https://www.gov.uk/tb-test-visa\">TB test page</a> and the <a href=\"https://www.gov.uk/tb-test-visa/countries-where-you-need-a-tb-test-to-enter-the-uk\">approved country list</a> before booking.</p>",
+        "officialSourceUrl": "https://www.gov.uk/healthcare-immigration-application/how-much-pay",
+        "lastVerifiedOn": "2026-12-10"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can anyone guarantee my UK student visa if I have an offer?",
+        "answerHtml": "<p>No. A university offer and a Confirmation of Acceptance for Studies (CAS) are required, but the visa decision is made by UK Visas and Immigration. Be careful with anyone who promises a visa, admission or a job.</p>"
+      },
+      {
+        "question": "How much money do I need to show for a UK Student visa?",
+        "answerHtml": "<p>GOV.UK says you need enough money for your course fee for 1 academic year (up to 9 months), as shown on your CAS, plus living costs of 1,570 pounds per month (London) or 1,203 pounds per month (outside London) for up to 9 months. You must hold the money for at least 28 days in a row. Amounts can change, so check the <a href=\"https://www.gov.uk/student-visa/money\">official page</a>.</p>"
+      },
+      {
+        "question": "Do Bangladeshi students need a TB test for the UK?",
+        "answerHtml": "<p>GOV.UK lists Bangladesh among the countries where a TB test is needed if you are coming for 6 months or more and have lived there for 6 months or more. The chest x-ray must be done at a Home Office-approved clinic. See the <a href=\"https://www.gov.uk/tb-test-visa\">TB test page</a>.</p>"
+      },
+      {
+        "question": "Which English test do I need?",
+        "answerHtml": "<p>You will usually need to prove your English. Many applicants take a Secure English Language Test (SELT) from an approved provider, at a level equivalent to CEFR B2 for degree level or above. Universities may ask for specific scores or accept their own assessment, so check your course page and the <a href=\"https://www.gov.uk/student-visa/knowledge-of-english\">GOV.UK English page</a>.</p>"
+      },
+      {
+        "question": "Can I work while studying in the UK?",
+        "answerHtml": "<p>It depends on your course and sponsor. Home Office guidance says full-time degree-level students at eligible higher education providers can usually work up to 20 hours a week in term-time and full-time in vacations; below-degree students up to 10 hours. Your visa will state your conditions. Do not plan to pay fees from part-time work.</p>"
+      },
+      {
+        "question": "Can my spouse and children come with me?",
+        "answerHtml": "<p>Only in limited cases. GOV.UK says dependants can come if you are a government-sponsored student on a course longer than 6 months, or on a postgraduate course at level 7 or above lasting 9 months or longer. For courses starting on or after 1 January 2024 the postgraduate route is limited to PhDs, other doctorates and research-based higher degrees. Check the <a href=\"https://www.gov.uk/student-visa/family-members\">family members page</a>.</p>"
+      },
+      {
+        "question": "What is the Graduate visa?",
+        "answerHtml": "<p>It lets eligible students stay in the UK after successfully completing a UK course. GOV.UK says it lasts 2 years if you apply on or before 31 December 2026 and 18 months if you apply on or after 1 January 2027, and 3 years for doctorates. You must apply from inside the UK. See the <a href=\"https://www.gov.uk/graduate-visa\">Graduate visa page</a>.</p>"
+      },
+      {
+        "question": "When should I start applying?",
+        "answerHtml": "<p>For undergraduate courses UCAS lists 13 January 2027 as the equal consideration date for most 2027-entry courses. You can apply for the Student visa up to 6 months before your course starts and within 6 months of getting your CAS. Start early so you have time for English tests, documents and any TB certificate.</p>"
+      }
+    ],
+    "seo": {
+      "title": "Study in the UK for Bangladeshi Students | EduGate",
+      "description": "Guide for Bangladeshi students to study in the UK: UCAS, English tests, Student visa funds, TB test, health surcharge and Graduate visa."
+    }
+  },
+  {
+    "country": "Australia",
+    "slug": "study-in-australia",
+    "name": "Study in Australia",
+    "tagline": "Understand the Student visa, OSHC and costs before you choose a course",
+    "summary": "A plain-English guide for Bangladeshi students and parents on studying in Australia: course types, English tests, the Student visa (subclass 500), Genuine Student requirement, OSHC, financial capacity and work rights.",
+    "themeColor": "#0E7C86",
+    "sections": [
+      {
+        "key": "introduction",
+        "title": "Introduction to studying in Australia",
+        "contentHtml": "<p>Study Australia, the Australian Government's official site for international students, says Australia has learning institutions including universities, vocational education and training (VET) providers, schools and English language colleges. International students at these providers usually need a Student visa (subclass 500), which the Department of Home Affairs describes as a visa to visit Australia to participate in a course of study.</p>\n<p>This guide is written for Bangladeshi students and parents. It explains how to choose a course, what the Student visa and Overseas Student Health Cover (OSHC) involve, and how to plan your money. Figures were read on official pages in December 2026 and can change, so always check the <a href=\"https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500\">Home Affairs Student visa page</a> and <a href=\"https://www.studyaustralia.gov.au/en\">Study Australia</a>.</p>\n<p>Education providers decide admission and the Department of Home Affairs decides visas. No agent can guarantee either.</p>",
+        "officialSourceUrl": "https://www.studyaustralia.gov.au/en/plan-your-studies/australias-education-system",
+        "lastVerifiedOn": "2026-12-10"
+      },
+      {
+        "key": "benefits",
+        "title": "Why consider Australia",
+        "contentHtml": "<p>Study Australia describes Australia as offering a high-quality education system and says qualifications are valued by employers around the world. These are the site's own descriptions, so judge them against your own goals.</p>\n<p>Features you can verify and compare yourself:</p>\n<ul>\n<li>A range of provider types: universities, VET providers, English language colleges and schools.</li>\n<li>Support: Study Australia says the Australian Government, state and territory governments and education providers offer international student support for health, safety and wellbeing, plus information on legal rights and protections.</li>\n<li>Work rights during study (see the Student life section) and possible work after study through the Temporary Graduate visa for eligible graduates (see Post-study opportunities).</li>\n<li>A global alumni community: Study Australia says it has over three million alumni across 192 countries.</li>\n</ul>\n<p>We do not quote rankings here because we did not verify them independently. Explore <a href=\"https://www.studyaustralia.gov.au/en/why-australia\">Why Australia</a> and the <a href=\"https://www.studyaustralia.gov.au/en/life-in-australia/student-support-services\">student support services page</a>.</p>",
+        "officialSourceUrl": "https://www.studyaustralia.gov.au/en/why-australia",
+        "lastVerifiedOn": "2026-12-10"
+      },
+      {
+        "key": "education-system",
+        "title": "Australia's education system",
+        "contentHtml": "<p>Study Australia describes the main parts of the system for international students:</p>\n<ul>\n<li>English language courses (ELICOS): from five weeks to 60 weeks depending on level, with start dates throughout the year.</li>\n<li>Pathway and foundation courses: usually about 1 year, for students who do not quite meet direct-entry requirements.</li>\n<li>Vocational Education and Training (VET): usually 1 to 4 years, taught by TAFE institutes and private registered training organisations, with practical, job-focused learning.</li>\n<li>Higher education: universities and some other providers offer bachelor's, master's and doctoral degrees, plus graduate certificates, graduate diplomas and associate degrees.</li>\n</ul>\n<p>Study Australia says bachelor's degrees typically take 3 years (4 for an honours degree), postgraduate study 1 to 2 years, and doctorates about 3 years, with university years usually starting in March but other intakes available. The Australian Qualifications Framework (AQF) has 10 levels. The Student visa generally requires a full-time course registered on CRICOS, the official register for international students.</p>\n<p>Read the <a href=\"https://www.studyaustralia.gov.au/en/plan-your-studies/australias-education-system\">education system page</a>.</p>",
+        "officialSourceUrl": "https://www.studyaustralia.gov.au/en/plan-your-studies/australias-education-system",
+        "lastVerifiedOn": "2026-12-10"
+      },
+      {
+        "key": "popular-courses",
+        "title": "Choosing a course and study area",
+        "contentHtml": "<p>We do not publish 'most popular course' lists because we could not verify them from an official source. Instead, Study Australia's Areas of Study page groups courses into fields, including:</p>\n<ul>\n<li>Agriculture and agritech; Architecture and construction</li>\n<li>Business, management and commerce; Creative arts and design</li>\n<li>Education and training; Engineering and technology</li>\n<li>Environmental studies and sustainability; Health, medicine, nursing and psychology</li>\n<li>Information Technology (IT) and computing; Law and legal studies</li>\n<li>Media and communications; Sciences and mathematics; Society, culture and humanities</li>\n<li>Sport, fitness and personal services; Tourism and hospitality; Veterinary science</li>\n</ul>\n<p>Once you pick a field, use the Study Australia Course Search tool to compare courses, providers, fees, start dates and duration. Check that the course is registered for international students (CRICOS), because the Student visa requires a full-time CRICOS-registered course. Also check whether the course leads to a professional registration you may want; ask the provider.</p>\n<p>See <a href=\"https://www.studyaustralia.gov.au/en/plan-your-studies/areas-of-study\">Areas of study</a>.</p>",
+        "officialSourceUrl": "https://www.studyaustralia.gov.au/en/plan-your-studies/areas-of-study",
+        "lastVerifiedOn": "2026-12-10"
+      },
+      {
+        "key": "undergraduate",
+        "title": "Undergraduate study",
+        "contentHtml": "<p>Study Australia says that for higher education undergraduate courses you will need an Australian Senior Secondary Certificate of Education (Year 12) or equivalent, and some courses also require specific prerequisite subjects. It does not say how Bangladeshi qualifications are treated, so ask each provider how it assesses yours.</p>\n<p>Useful points from Study Australia:</p>\n<ul>\n<li>If you do not meet direct-entry requirements, a foundation course (also called a bridging program, usually one year) may help.</li>\n<li>Some providers give credit for previous study, called Recognition of Prior Learning.</li>\n<li>Bachelor's degrees typically last 3 years, or 4 for an honours degree, with 2 semesters (some providers use trimesters). Main intakes are usually around March, but mid-year starts may exist.</li>\n</ul>\n<p>Apply through the provider's website or an agent supported by the provider. The provider usually takes a few weeks to assess an application, and a successful applicant receives a letter of offer. Read the <a href=\"https://www.studyaustralia.gov.au/en/plan-your-studies/how-to-apply-to-study\">how to apply page</a>.</p>",
+        "officialSourceUrl": "https://www.studyaustralia.gov.au/en/plan-your-studies/how-to-apply-to-study",
+        "lastVerifiedOn": "2026-12-10"
+      },
+      {
+        "key": "postgraduate",
+        "title": "Postgraduate study",
+        "contentHtml": "<p>Study Australia says that for a higher education postgraduate course you must have completed at least one degree at undergraduate level, and providers may also consider research ability or relevant work experience. Application assessment may take longer for postgraduate courses.</p>\n<p>Key points:</p>\n<ul>\n<li>Postgraduate study typically lasts 1 to 2 years, usually in 2 semesters (some providers use three trimesters).</li>\n<li>Many providers offer Graduate Certificate and Graduate Diploma programs as well as master's degrees.</li>\n<li>Doctoral study typically takes about 3 years, with academic supervision and start dates agreed with a supervisor.</li>\n<li>Research degrees may be supported by the Australian Government Research Training Program (RTP); Study Australia says applications are made directly to a participating university.</li>\n</ul>\n<p>If you plan to bring family members, check the Home Affairs conditions before you apply, since rules for the Student visa have changed recently. Ask each provider about entry requirements, English levels and supervisor availability. See <a href=\"https://www.studyaustralia.gov.au/en/plan-your-studies/australias-education-system\">Australia's education system</a>.</p>",
+        "officialSourceUrl": "https://www.studyaustralia.gov.au/en/plan-your-studies/australias-education-system",
+        "lastVerifiedOn": "2026-12-10"
+      },
+      {
+        "key": "admission-requirements",
+        "title": "Admission requirements",
+        "contentHtml": "<p>Study Australia says academic entry requirements, including English level, vary depending on the course. Read the entry requirements on each provider's website and contact the provider if you have questions.</p>\n<p>Examples from Study Australia:</p>\n<ul>\n<li>English language courses (ELICOS): no academic entry requirement for General English; exam preparation courses may need an entry test.</li>\n<li>VET: usually no entrance exams, although some courses need particular subjects or work experience.</li>\n<li>Higher education undergraduate: Year 12 or equivalent, sometimes with prerequisite subjects.</li>\n<li>Higher education postgraduate: at least one undergraduate degree.</li>\n</ul>\n<p>After you accept the letter of offer, the provider issues a Confirmation of Enrolment (CoE), which you need for the visa. Home Affairs says the CoE must be for a full-time course registered on CRICOS and must still be valid when your visa is decided.</p>\n<p>Keep certified copies of your transcripts, certificates and passport ready. Use the <a href=\"https://www.studyaustralia.gov.au/en/plan-your-studies/how-to-apply-to-study\">Study Australia how to apply page</a>.</p>",
+        "officialSourceUrl": "https://www.studyaustralia.gov.au/en/plan-your-studies/how-to-apply-to-study",
+        "lastVerifiedOn": "2026-12-10"
+      },
+      {
+        "key": "english-requirements",
+        "title": "English language requirements",
+        "contentHtml": "<p>The Department of Home Affairs says you might need to provide evidence of your English skills with your Student visa application, using an approved test or an exemption. Use its Document Checklist tool to see whether it applies to you.</p>\n<p>For tests taken on or after 7 August 2025, Home Affairs lists a minimum IELTS Academic score of 6.0 for the principal course, 5.5 if the course is combined with at least 10 weeks of ELICOS or an eligible foundation or pathway program, and 5.0 if combined with at least 20 weeks of ELICOS. Other approved tests are listed with their own scores.</p>\n<ul>\n<li>Tests delivered entirely online (at-home or remote-proctored) are not accepted for the visa.</li>\n<li>Some exemptions exist, for example for a stand-alone ELICOS course.</li>\n</ul>\n<p>These are visa minimums only. Your education provider may ask for higher scores, so check the course page and the <a href=\"https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500\">Home Affairs Student visa page</a>. Study Australia also lists <a href=\"https://www.studyaustralia.gov.au/en/plan-your-move/language-testing-organisations\">language testing organisations</a>.</p>",
+        "officialSourceUrl": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500",
+        "lastVerifiedOn": "2026-12-10"
+      },
+      {
+        "key": "tuition-fees",
+        "title": "Tuition fees",
+        "contentHtml": "<p>Study Australia says tuition fees for international students vary across cities and programs, and depend on your education provider, level of study and location. There may be extra course costs such as learning materials or clothing requirements, for example safety boots or a laboratory coat.</p>\n<p>We do not give fee ranges because we could not verify them from an official source. To compare real fees:</p>\n<ul>\n<li>Use the Study Australia Course Search tool, which shows fees, start dates and duration for courses.</li>\n<li>Check your Letter of Offer for the fee, payment dates and refund terms before accepting.</li>\n<li>Ask about extra charges and possible scholarships.</li>\n</ul>\n<p>For the Student visa, Home Affairs says you must show enough money for at least the first 12 months of course fees (or the full fee if the course is 12 months or less), less amounts you can prove you have already paid. See the <a href=\"https://www.studyaustralia.gov.au/en/life-in-australia/living-and-education-costs\">Living and education costs page</a>.</p>",
+        "officialSourceUrl": "https://www.studyaustralia.gov.au/en/life-in-australia/living-and-education-costs",
+        "lastVerifiedOn": "2026-12-10"
+      },
+      {
+        "key": "scholarships",
+        "title": "Scholarships",
+        "contentHtml": "<p>Study Australia lists several types of support. Eligibility rules differ and you must check them yourself.</p>\n<ul>\n<li>Australia Awards Scholarships: Study Australia describes them as government-funded grants for students from a selection of developing countries who can show leadership qualities. We could not verify from an official page whether Bangladesh is currently eligible, so check the official Australia Awards information.</li>\n<li>Australian Government Research Training Program (RTP): supports domestic and international research doctorate and research masters students; apply directly to a participating university.</li>\n<li>Education provider scholarships: providers regularly offer scholarships to qualifying international students based on academic merit. You can search for them in the Course Search tool, or contact the provider's international office.</li>\n<li>Regional and state scholarships: some universities in smaller cities and some state or territory programs have their own scholarships.</li>\n</ul>\n<p>Scholarships are competitive, subject to the funder's decision, and may not cover all costs. For the Student visa, scholarship evidence can count towards financial capacity only if it meets Home Affairs rules. Start at <a href=\"https://www.studyaustralia.gov.au/en/plan-your-studies/scholarships\">Study Australia: Scholarships</a>.</p>",
+        "officialSourceUrl": "https://www.studyaustralia.gov.au/en/plan-your-studies/scholarships",
+        "lastVerifiedOn": "2026-12-10"
+      },
+      {
+        "key": "application-process",
+        "title": "Application process step by step",
+        "contentHtml": "<ol>\n<li>Explore study options and use the Course Search tool to compare providers.</li>\n<li>Check the academic and English requirements on each provider's website.</li>\n<li>Apply directly to the provider, or use an education agent supported by the provider.</li>\n<li>If successful, you receive a letter of offer. Study Australia says to read it carefully, including fees, conditions and refund arrangements.</li>\n<li>Accept the offer and receive your Confirmation of Enrolment (CoE).</li>\n<li>Arrange Overseas Student Health Cover (OSHC).</li>\n<li>Prepare documents and lodge your Student visa application with the Department of Home Affairs.</li>\n</ol>\n<p>If you use an agent, Study Australia advises understanding fees before signing, asking for receipts, and speaking to more than one agent. It also says education agents cannot guarantee a permanent visa or work placement after you graduate.</p>\n<p>Follow the <a href=\"https://www.studyaustralia.gov.au/en/plan-your-move/visa-application-process\">Study Australia visa application steps</a>.</p>",
+        "officialSourceUrl": "https://www.studyaustralia.gov.au/en/plan-your-studies/how-to-apply-to-study",
+        "lastVerifiedOn": "2026-12-10"
+      },
+      {
+        "key": "visa-guidance",
+        "title": "Student visa (subclass 500) guidance",
+        "contentHtml": "<p>Home Affairs lists requirements that include: being enrolled in a full-time CRICOS-registered course with a valid CoE; having OSHC; having enough money; being a genuine student; meeting character and health requirements; and, if you are 18 or older, signing an Australian Values Statement.</p>\n<p>The Genuine Student requirement asks you to show your study is the primary reason for the visa. The online form asks questions on your circumstances (including ties to family, community, employment and economic circumstances), why you chose this course and provider, and how the course will benefit you. Each answer has a 150-word limit, must be in English, and should be backed by supporting documents.</p>\n<p>At the time of writing (December 2026) Home Affairs also says:</p>\n<ul>\n<li>From 2 October 2026, most Student visa applications must be lodged outside Australia.</li>\n<li>The visa application charge is shown as from 2,500 Australian dollars (concessions apply in limited circumstances). Use the Visa Pricing Estimator.</li>\n<li>Check the processing time guide, which is only an indication.</li>\n</ul>\n<p>Visa decisions are made by Home Affairs and cannot be guaranteed. Read the <a href=\"https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500\">Student visa page</a>.</p>",
+        "officialSourceUrl": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500",
+        "lastVerifiedOn": "2026-12-10"
+      },
+      {
+        "key": "financial-requirements",
+        "title": "Financial capacity for the visa",
+        "contentHtml": "<p>Home Affairs says you must have enough money for your stay. At a minimum this covers travel, 12 months of course fees (or pro rata), 12 months of living costs for you and any family coming with you, and school fees for any school-age children. Amounts listed at the time of reading (December 2026):</p>\n<ul>\n<li>Living costs for 12 months: 29,710 Australian dollars for the student, 10,394 for a partner and 4,449 for a child.</li>\n<li>Course fees: the first 12 months of fees, less amounts you can prove you already paid.</li>\n<li>Travel: 2,000 Australian dollars as a guide if applying from outside Australia.</li>\n<li>Schooling: at least 13,502 Australian dollars per year for each school-age child.</li>\n</ul>\n<p>Evidence can include money deposited with a financial institution, a government or bank loan, or scholarships. Alternatively you can show that parents or a partner had annual income of at least 87,856 Australian dollars (102,500 if you bring family) in the previous 12 months. Home Affairs says you should not rely on work to support yourself. Use the Document Checklist tool and the <a href=\"https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500\">Student visa page</a>.</p>",
+        "officialSourceUrl": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500",
+        "lastVerifiedOn": "2026-12-10"
+      },
+      {
+        "key": "oshc",
+        "title": "Overseas Student Health Cover (OSHC)",
+        "contentHtml": "<p>Study Australia says international students in Australia must have Overseas Student Health Cover (OSHC) for the whole time they study, and so must dependants such as a spouse and children under 18. Home Affairs makes adequate health insurance, normally OSHC from an approved provider, a Student visa requirement for you and any family members.</p>\n<p>What it covers: Study Australia says the compulsory minimum plan will usually cover doctor (GP) visits, some hospital treatments, ambulance and limited medicines. It does not cover dental, optical or physiotherapy, which need 'Extras' cover or separate insurance.</p>\n<p>Key rules from Home Affairs:</p>\n<ul>\n<li>If you apply from outside Australia, cover must start from the day you arrive, not the day your course starts.</li>\n<li>You must keep OSHC until you leave Australia, and you may be refused entry if you cannot prove you have it.</li>\n<li>Your provider or agent may arrange it; otherwise you need the policy number for your visa application. Applications without this information are refused.</li>\n</ul>\n<p>Study Australia names insurers including ahm OSHC, Allianz Care Australia, Bupa Australia, CBHS International Health, Medibank Private and nib OSHC. Compare prices and benefits. See <a href=\"https://www.studyaustralia.gov.au/en/plan-your-move/overseas-student-health-cover-oshc\">Study Australia: OSHC</a>.</p>",
+        "officialSourceUrl": "https://www.studyaustralia.gov.au/en/plan-your-move/overseas-student-health-cover-oshc",
+        "lastVerifiedOn": "2026-12-10"
+      },
+      {
+        "key": "accommodation",
+        "title": "Accommodation",
+        "contentHtml": "<p>Study Australia says student accommodation can be in high demand, so start researching once your study location is confirmed, and apply early where required. It lists these options: on or near campus housing, purpose-built student accommodation, private rental, shared accommodation and homestay.</p>\n<p>What to compare:</p>\n<ul>\n<li>Total cost including rent, bond (a security payment), electricity, gas, water and internet.</li>\n<li>Distance and transport time to campus.</li>\n<li>Included services such as furniture, meals and cleaning.</li>\n<li>Safety and legitimacy: check the accommodation and the person offering it are genuine before signing or transferring money.</li>\n</ul>\n<p>Study Australia warns that an offer of study does not guarantee accommodation, and that homestay may suit younger students with extra welfare rules for under-18s. Some properties join the Student Accommodation Association's National Property Accreditation Scheme. Its Cost of Living Calculator gives only approximate costs and was last updated in November 2023, so confirm current prices with providers.</p>\n<p>See <a href=\"https://www.studyaustralia.gov.au/en/life-in-australia/accommodation\">Study Australia: Accommodation</a>.</p>",
+        "officialSourceUrl": "https://www.studyaustralia.gov.au/en/life-in-australia/accommodation",
+        "lastVerifiedOn": "2026-12-10"
+      },
+      {
+        "key": "student-life",
+        "title": "Student life and working while you study",
+        "contentHtml": "<p>Study Australia says all international students can access help for health, safety and wellbeing, including on-campus support, legal rights information, disability support and student clubs and associations.</p>\n<p>Work: Study Australia lists, as a responsibility of student visa holders, not working more than 48 hours in a fortnight during study terms and semesters. It also says to:</p>\n<ul>\n<li>Check your visa status to confirm you are allowed to work.</li>\n<li>Apply for a tax file number and give it to your employer.</li>\n<li>Expect a payslip within one working day of pay, and know that employers must pay superannuation if you are eligible.</li>\n<li>Learn your rights, including minimum wage and workplace safety, from the Fair Work Ombudsman.</li>\n</ul>\n<p>Home Affairs advises students not to rely on work to support themselves in Australia. Balance study, work and wellbeing, and talk to your provider's international student support team if you have money problems. Details are on <a href=\"https://www.studyaustralia.gov.au/en/work-in-australia/work-rights-and-responsibilities/your-work-rights-explained\">Study Australia: work rights explained</a>.</p>",
+        "officialSourceUrl": "https://www.studyaustralia.gov.au/en/work-in-australia/work-rights-and-responsibilities/your-work-rights-explained",
+        "lastVerifiedOn": "2026-12-10"
+      },
+      {
+        "key": "post-study-opportunities",
+        "title": "After your studies",
+        "contentHtml": "<p>Study Australia says that if you want to stay in Australia after your studies you will need a new visa. Options it lists include:</p>\n<ul>\n<li>The Temporary Graduate visa (subclass 485) Post-Study Work stream, which you may be eligible for if you have a bachelor's, master's or doctoral degree. Check the Home Affairs page for eligibility and length of stay, which we did not verify here.</li>\n<li>Employer sponsorship: an Australian employer may be able to sponsor you for a new visa.</li>\n<li>Submitting an Expression of Interest through SkillSelect for a visa to live and work in Australia.</li>\n</ul>\n<p>Study Australia also describes career fairs, employment hubs and graduate programs, and an alumni network that can help if you return to Bangladesh or work elsewhere.</p>\n<p>Important: education agents cannot guarantee a permanent visa or work placement after you graduate. Immigration rules and eligibility change, so confirm them with Home Affairs before choosing a course on the basis of future migration hopes. See <a href=\"https://www.studyaustralia.gov.au/en/work-in-australia/work-after-graduating\">Study Australia: Work after graduating</a>.</p>",
+        "officialSourceUrl": "https://www.studyaustralia.gov.au/en/work-in-australia/work-after-graduating",
+        "lastVerifiedOn": "2026-12-10"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Do I need Overseas Student Health Cover (OSHC)?",
+        "answerHtml": "<p>Study Australia says international students must have OSHC for the whole time they study, and Home Affairs makes adequate health insurance a Student visa requirement. Cover must start from the day you arrive, not the day your course starts. See the <a href=\"https://www.studyaustralia.gov.au/en/plan-your-move/overseas-student-health-cover-oshc\">OSHC page</a>.</p>"
+      },
+      {
+        "question": "Do I have to take an English test?",
+        "answerHtml": "<p>You might need to, unless an exemption applies. Home Affairs lists IELTS Academic 6.0 as the minimum for the principal course (for tests taken on or after 7 August 2025), with lower scores if you also study ELICOS or an eligible foundation or pathway program. Tests delivered entirely online are not accepted. Your provider may ask for more.</p>"
+      },
+      {
+        "question": "How much money do I need to show for the visa?",
+        "answerHtml": "<p>Home Affairs lists 29,710 Australian dollars for 12 months of student living costs (plus 10,394 for a partner and 4,449 for a child), the first 12 months of course fees, and travel costs, as read in December 2026. Alternatively, parents' or a partner's income evidence may be accepted. Amounts change, so check the <a href=\"https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500\">official page</a>.</p>"
+      },
+      {
+        "question": "How many hours can I work while studying?",
+        "answerHtml": "<p>Study Australia says student visa holders must not work more than 48 hours in a fortnight during study terms and semesters. Check your visa conditions, and do not rely on work to pay your main costs.</p>"
+      },
+      {
+        "question": "What is the Genuine Student requirement?",
+        "answerHtml": "<p>Home Affairs requires applicants to show they are a genuine student and that studying is the primary reason for the visa. The application form asks about your circumstances, why you chose the course and provider, and the benefit of the course. Each answer has a 150-word limit, must be in English and should be supported by documents.</p>"
+      },
+      {
+        "question": "Can an agent guarantee my visa or permanent residence?",
+        "answerHtml": "<p>No. Study Australia says education agents cannot guarantee a permanent visa or work placement after you graduate. Visa decisions are made by the Department of Home Affairs.</p>"
+      },
+      {
+        "question": "Can I apply for a work visa after I graduate?",
+        "answerHtml": "<p>Study Australia says you may be eligible for the Temporary Graduate visa (subclass 485) Post-Study Work stream if you have a bachelor's, master's or doctoral degree, but you should check eligibility with Home Affairs. Other routes such as employer sponsorship exist. Nothing is guaranteed.</p>"
+      },
+      {
+        "question": "Can I apply for the Student visa from inside Australia?",
+        "answerHtml": "<p>Home Affairs says that from 2 October 2026 most Student visa applications must be lodged outside Australia, and you can only apply inside Australia if you hold an eligible visa and meet an exemption category. Students applying from Bangladesh should apply from outside Australia and check the latest rules.</p>"
+      }
+    ],
+    "seo": {
+      "title": "Study in Australia for Bangladeshi Students | EduGate",
+      "description": "Guide for Bangladeshi students to study in Australia: Student visa subclass 500, OSHC, English tests, financial capacity, work rights and scholarships."
+    }
+  },
+  {
+    "country": "Japan",
+    "slug": "study-in-japan",
+    "name": "Study in Japan",
+    "tagline": "Language, COE, part-time work rules and costs explained from official sources",
+    "summary": "A plain-English guide for Bangladeshi students and parents on studying in Japan: school types, Japanese and English-taught programs, EJU and JLPT, Certificate of Eligibility, 28-hour part-time work rule, costs and scholarships.",
+    "themeColor": "#B0122E",
+    "sections": [
+      {
+        "key": "introduction",
+        "title": "Introduction to studying in Japan",
+        "contentHtml": "<p>The Study in Japan website, a government-approved information site, says about 220,000 international students from more than 170 countries and regions study at higher educational institutions in Japan. It describes five types of higher education institutions that international students can enter: colleges of technology, specialized training colleges (post-secondary courses), junior colleges, universities (undergraduate) and graduate schools. There are also Japanese language institutes for students who want to learn Japanese first.</p>\n<p>Higher education in Japan starts after 12 years of school education. The academic year usually starts in April, and some universities also offer autumn entry in September or October.</p>\n<p>This guide is for Bangladeshi students and parents. Figures were read in December 2026 and can change, so always check <a href=\"https://www.studyinjapan.go.jp/en/\">Study in Japan</a> and each school's own page. Schools decide admission and the Japanese immigration authorities decide visas; nothing is guaranteed.</p>",
+        "officialSourceUrl": "https://www.studyinjapan.go.jp/en/why/why-japan/",
+        "lastVerifiedOn": "2026-12-10"
+      },
+      {
+        "key": "benefits",
+        "title": "Why consider Japan",
+        "contentHtml": "<p>Study in Japan describes several attractions. These are the site's own descriptions, so compare them with your own goals:</p>\n<ul>\n<li>Science and technology: it says you can learn about cutting-edge science, technology and medicine.</li>\n<li>Culture and environment: heritage sites, traditional food, four seasons and a reputation for hospitality.</li>\n<li>Living environment: it describes Japan as having a low crime rate and reliable public transport.</li>\n<li>Health insurance: it says a well-established health insurance system lets you receive medical care for a small fee. Residents staying three months or more must join National Health Insurance, which covers 70% of medical costs, and you pay 30%.</li>\n<li>Costs and support: it says academic fees are not as high as in some other major study destinations, and many schools provide scholarship or tuition exemption or reduction programs for international students.</li>\n</ul>\n<p>Language matters: classes at most universities are in Japanese, although degree programs taught fully in English exist (see the English-taught programs section). Read <a href=\"https://www.studyinjapan.go.jp/en/why/why-japan/\">Why Japan</a>.</p>",
+        "officialSourceUrl": "https://www.studyinjapan.go.jp/en/why/why-japan/",
+        "lastVerifiedOn": "2026-12-10"
+      },
+      {
+        "key": "education-system",
+        "title": "Japan's education system",
+        "contentHtml": "<p>Study in Japan says higher education starts after 12 years of education: 6 years of elementary school, 3 years of lower secondary and 3 years of upper secondary school. The main qualifications and standard study periods on its Educational System page are:</p>\n<ul>\n<li>University (undergraduate): bachelor's degree, usually 4 years (124 or more credits); 6 years for medicine, dentistry, veterinary and pharmacy programs.</li>\n<li>Junior college: associate degree, 2 or 3 years.</li>\n<li>College of technology: associate degree, 5 years (or 5 and a half years), with a 2-year advanced course leading to a bachelor's degree.</li>\n<li>Graduate school: master's degree 2 years; doctoral program usually 5 years (including the master's stage).</li>\n<li>Specialized training colleges also take international students.</li>\n</ul>\n<p>Institutions are national, public or private. The academic year starts in April for most schools. Check each school for its own structure and for how your Bangladeshi qualifications are assessed. See <a href=\"https://www.studyinjapan.go.jp/en/planning/educational-system/\">Japanese Educational System</a>.</p>",
+        "officialSourceUrl": "https://www.studyinjapan.go.jp/en/planning/educational-system/",
+        "lastVerifiedOn": "2026-12-10"
+      },
+      {
+        "key": "popular-courses",
+        "title": "Choosing a course and school",
+        "contentHtml": "<p>We do not publish 'most popular course' lists because we could not verify them from an official source. Study in Japan offers a school search where you can find schools by major, campus location, language of instruction and other interests, plus a separate search for scholarships and tuition reduction programs.</p>\n<p>A practical approach:</p>\n<ol>\n<li>Decide your level: Japanese language institute, junior college, college of technology, specialized training college, university or graduate school.</li>\n<li>Decide the language of study: Japanese, or English if the degree program is taught fully in English.</li>\n<li>Search by major and location on the official school search, then read each school's admission guidelines.</li>\n<li>Check whether the school offers scholarships and what exams it requires.</li>\n</ol>\n<p>Study in Japan advises asking each school's international student office about requirements, since each school sets its own. Use the <a href=\"https://www.studyinjapan.go.jp/en/search-for-schools/school_search.php\">Study in Japan school search</a> and read <a href=\"https://www.studyinjapan.go.jp/en/planning/learn-about-schools/universities/\">Universities and Junior Colleges</a>.</p>",
+        "officialSourceUrl": "https://www.studyinjapan.go.jp/en/planning/learn-about-schools/universities/",
+        "lastVerifiedOn": "2026-12-10"
+      },
+      {
+        "key": "undergraduate",
+        "title": "Undergraduate study",
+        "contentHtml": "<p>Study in Japan says university undergraduate programs generally take four years (six for medical, dental, veterinary and some pharmaceutical programs), and junior colleges take two or three. Many schools admit international students to degree programs, and the academic year starts in April, with some autumn entry.</p>\n<p>Admission requirements listed include completing 12 years of formal school education. If education in your country is shorter than 12 years, you may need a designated university preparatory course. The page asks you to consult the Japanese embassy in your country to find out how your schooling is counted, so Bangladeshi students should check how their qualifications are treated and ask the school as well.</p>\n<p>Common application materials: an application form, high school diploma and transcript, a recommendation letter, and proof of Japanese or English ability. Many schools run entrance examinations for international students; some use an evaluation of documents, an interview or the EJU examination. Requirements differ by school, so read the guidelines carefully. See <a href=\"https://www.studyinjapan.go.jp/en/planning/learn-about-schools/universities/\">Universities and Junior Colleges</a>.</p>",
+        "officialSourceUrl": "https://www.studyinjapan.go.jp/en/planning/learn-about-schools/universities/",
+        "lastVerifiedOn": "2026-12-10"
+      },
+      {
+        "key": "postgraduate",
+        "title": "Postgraduate study",
+        "contentHtml": "<p>Study in Japan says master's programs generally last 2 years and doctoral programs about 5 years, and that most graduate programs are taught in Japanese although new programs taught fully in English are emerging. Many schools offer both April and autumn (September or October) admission.</p>\n<p>To enter a master's program or the first half of a doctoral program, the page lists several routes, including graduating from a four-year university or completing 16 years of formal study in your country. Medical, dental, pharmaceutical and veterinary doctoral applicants need at least 18 years. Ask the school how your Bangladeshi degree and years of study are counted.</p>\n<p>Research students who do not aim for a degree can also enrol, but the page notes different residence status rules for some research students. The site also has guidance on preparing a research proposal and finding a thesis advisor, which usually matters for graduate applications.</p>\n<p>English guideline: TOEFL iBT 75 to 80 or IELTS 6 for English-taught graduate programs, although each school sets its own. See <a href=\"https://www.studyinjapan.go.jp/en/planning/learn-about-schools/graduate-schools/\">Graduate Schools</a>.</p>",
+        "officialSourceUrl": "https://www.studyinjapan.go.jp/en/planning/learn-about-schools/graduate-schools/",
+        "lastVerifiedOn": "2026-12-10"
+      },
+      {
+        "key": "admission-requirements",
+        "title": "Admission requirements",
+        "contentHtml": "<p>Study in Japan says each school sets its own requirements and application documents. Check the admission guidelines of every school you apply to.</p>\n<p>Examinations that may be required:</p>\n<ul>\n<li>EJU (Examination for Japanese University Admission for International Students): required for submission by 479 Japanese universities according to the site, including most national universities. Scores are valid for two years.</li>\n<li>JLPT (Japanese Language Proficiency Test), for Japanese-taught programs.</li>\n<li>English proof such as TOEFL, IELTS, TOEIC or Eiken: the site says most Japanese universities require it.</li>\n<li>Proof of completing secondary education: SAT, ACT, International Baccalaureate or country-specific entrance exams may be accepted, depending on the school.</li>\n</ul>\n<p>Some schools offer prearrival admission, which lets applicants get an admission offer while still in their home country. Other schools may require you to travel to Japan for an exam; Study in Japan says you would need a Temporary Visitor visa for that. Contact schools early. See <a href=\"https://www.studyinjapan.go.jp/en/planning/examination/\">Examinations</a>.</p>",
+        "officialSourceUrl": "https://www.studyinjapan.go.jp/en/planning/examination/",
+        "lastVerifiedOn": "2026-12-10"
+      },
+      {
+        "key": "english-requirements",
+        "title": "English language requirements",
+        "contentHtml": "<p>Study in Japan says most Japanese universities require proof of English proficiency in the application, and lists TOEFL, IELTS, TOEIC and Eiken as examples. Check which test and score each school accepts.</p>\n<p>For degree programs taught fully in English, the site gives these guidelines only:</p>\n<ul>\n<li>Undergraduate: TOEFL iBT 71 to 80, or IELTS 5.5 to 6.</li>\n<li>Graduate school: TOEFL iBT 75 to 80, or IELTS 6.</li>\n</ul>\n<p>These are not binding. Each school and program sets its own score, and competitive programs may ask for more. English test scores are not enough for most Japanese-taught programs, which need Japanese ability (see the Japanese language requirements section).</p>\n<p>Plan test dates early because you may also have to take other exams. Read the guidelines on <a href=\"https://www.studyinjapan.go.jp/en/planning/learn-about-schools/universities/\">Universities and Junior Colleges</a> and the <a href=\"https://www.studyinjapan.go.jp/en/planning/examination/\">Examinations</a> page.</p>",
+        "officialSourceUrl": "https://www.studyinjapan.go.jp/en/planning/learn-about-schools/universities/",
+        "lastVerifiedOn": "2026-12-10"
+      },
+      {
+        "key": "japanese-language-schools",
+        "title": "Japanese language schools",
+        "contentHtml": "<p>Study in Japan says Japanese language institutions are for non-native speakers who want to learn Japanese before entering a university or for other purposes such as business Japanese. It says Japan has over 600 Japanese language schools with about 49,000 students. Types include Japanese language schools, Japanese programs at vocational schools, and programs for international students at private universities and junior colleges.</p>\n<ul>\n<li>Admission periods are usually April and October; some schools also start in January or July.</li>\n<li>To receive the 'Student' status of residence you must attend a Japanese language institution designated by the Minister of Justice in a public notice. The site links to the Ministry of Justice list of authorised schools.</li>\n<li>The Academic Fees page gives an approximate first-year cost range of 610,000 to 1,900,000 yen for Japanese language institutions, and says fees may vary by course.</li>\n</ul>\n<p>Ask about refund policies, class sizes, dormitories and preparation for the JLPT or EJU before paying. See <a href=\"https://www.studyinjapan.go.jp/en/planning/learn-about-schools/japanese-language-schools/\">Japanese Language Institutes</a>.</p>",
+        "officialSourceUrl": "https://www.studyinjapan.go.jp/en/planning/learn-about-schools/japanese-language-schools/",
+        "lastVerifiedOn": "2026-12-10"
+      },
+      {
+        "key": "japanese-language-requirements",
+        "title": "Japanese language requirements",
+        "contentHtml": "<p>Study in Japan says that to be accepted into a Japanese university or junior college program taught in Japanese, applicants must have passed JLPT N1 or N2 and scored at least 250 on the Japanese section of the EJU. Requirements differ by school, so check the school's own rules.</p>\n<p>About the tests, according to the site:</p>\n<ul>\n<li>The JLPT has 5 levels, N1 to N5; N1 is the highest. It is held twice a year (July and December) in many countries.</li>\n<li>The EJU is held twice a year, in June and November. It tests Japanese plus science, Japan and the World, and mathematics.</li>\n<li>At the time of reading, the EJU overseas test locations on the page did not list Bangladesh, so check the current EJU information and ask your schools whether other evidence is accepted.</li>\n<li>The page says reaching JLPT N1 or N2 takes roughly 600 to 900 or more hours of study.</li>\n</ul>\n<p>Plan Japanese study early, and consider a Japanese language institute if you need more time. See <a href=\"https://www.studyinjapan.go.jp/en/planning/examination/\">Examinations</a>.</p>",
+        "officialSourceUrl": "https://www.studyinjapan.go.jp/en/planning/examination/",
+        "lastVerifiedOn": "2026-12-10"
+      },
+      {
+        "key": "english-taught-programs",
+        "title": "English-taught programs",
+        "contentHtml": "<p>Study in Japan says that as Japanese universities become more global, some universities and graduate schools have degree programs where students can earn a degree by taking classes only in English, so Japanese is not a barrier to study. It also says that no such programs exist at colleges of technology and specialized training colleges.</p>\n<p>Availability varies a lot by school, subject and level, and you must verify each program yourself:</p>\n<ul>\n<li>Use the official list of schools that offer degree programs in English on Study in Japan.</li>\n<li>Check the entry requirements, English score and admission dates for each program.</li>\n<li>Ask the school which parts of the program, if any, require Japanese.</li>\n</ul>\n<p>Past students quoted on the site say that even in an English-only course it is easier to live in Japan and find a job if you study everyday Japanese. Do not assume that an English program means no Japanese is needed for life or job-hunting.</p>\n<p>See <a href=\"https://www.studyinjapan.go.jp/en/planning/learn-about-schools/english-programs/\">Degree Programs in English</a>.</p>",
+        "officialSourceUrl": "https://www.studyinjapan.go.jp/en/planning/learn-about-schools/english-programs/",
+        "lastVerifiedOn": "2026-12-10"
+      },
+      {
+        "key": "certificate-of-eligibility",
+        "title": "Certificate of Eligibility (COE)",
+        "contentHtml": "<p>The Immigration Services Agency of Japan (ISA) says a Certificate of Eligibility is an application made in advance, before entering Japan, to show you meet the landing conditions for your intended activity. Once issued, it can be shown when you apply for a visa or at landing so that the visa or permission is obtained smoothly. The ISA page says there is no fee, and the standard processing period is 1 to 3 months.</p>\n<p>Study in Japan explains how it works for students:</p>\n<ul>\n<li>The student or a proxy, such as a family member or an employee of the accepting school, applies at a regional immigration services bureau in Japan.</li>\n<li>In most cases the school acts as the student's proxy. Contact the school for its required documents.</li>\n<li>You may be asked to prove that you can pay your expenses, for example with a savings balance certificate, income certificate for the past year and documents on the source of funds.</li>\n<li>After the COE is issued, you apply for a visa at a Japanese embassy or consulate, with your passport, visa form, photographs and a COE (a copy is accepted).</li>\n</ul>\n<p>The ISA page was read in Japanese. Always confirm current steps with your school and the embassy. See the <a href=\"https://www.studyinjapan.go.jp/en/planning/immigration-procedures/\">immigration page</a> and <a href=\"https://www.moj.go.jp/isa/applications/procedures/16-1.html\">ISA procedure</a>.</p>",
+        "officialSourceUrl": "https://www.moj.go.jp/isa/applications/procedures/16-1.html",
+        "lastVerifiedOn": "2026-12-10"
+      },
+      {
+        "key": "part-time-work",
+        "title": "Part-time work rules",
+        "contentHtml": "<p>Study in Japan says the 'Student' status of residence does not permit work by itself. To work part-time you need 'permission to engage in activities other than that permitted under the status of residence previously granted' from a regional immigration services bureau. Students who will stay more than three months may apply at the airport or port of entry when first arriving.</p>\n<p>Conditions listed on the site:</p>\n<ul>\n<li>The work must be within 28 hours a week (up to eight hours a day during long school holidays).</li>\n<li>It must not affect your studies, and you must keep student status.</li>\n<li>The income is meant to supplement study costs, not for saving or sending money abroad.</li>\n<li>Adult entertainment businesses are prohibited by law.</li>\n</ul>\n<p>Breaking the rules can lead to punishment and deportation, and low attendance can stop an extension of stay. The site says about 65% of privately financed students work part-time, earning around 81,000 yen a month on average, and warns that claims of very high pay are false. Do not plan to fund your studies from part-time work. See <a href=\"https://www.studyinjapan.go.jp/en/work-in-japan/part-time-jobs/\">Part-Time Work</a>.</p>",
+        "officialSourceUrl": "https://www.studyinjapan.go.jp/en/work-in-japan/part-time-jobs/",
+        "lastVerifiedOn": "2026-12-10"
+      },
+      {
+        "key": "tuition-fees",
+        "title": "Tuition fees",
+        "contentHtml": "<p>Study in Japan's Academic Fees page gives approximate average first-year admission and tuition fees. Figures were read in December 2026 and are averages only:</p>\n<ul>\n<li>Universities (undergraduate): about 820,000 yen national; 910,000 yen local public; 1,300,000 yen private (excluding medical, dental and pharmaceutical programs).</li>\n<li>Graduate schools: about 820,000 yen national; 900,000 yen local public; 1,100,000 yen private (excluding medical, dental and pharmaceutical programs).</li>\n<li>Specialized training colleges: about 1,300,000 yen.</li>\n<li>Japanese language institutions: about 610,000 to 1,900,000 yen.</li>\n</ul>\n<p>The page says admission fees and tuition vary by school, tuition may differ by place of residence, and you may also pay examination fees, teaching materials and practical training fees. It says many schools provide scholarship or tuition exemption and reduction programs for international students.</p>\n<p>Always check the school's own fee table and refund terms. See <a href=\"https://www.studyinjapan.go.jp/en/planning/academic-fees/\">Academic Fees</a>.</p>",
+        "officialSourceUrl": "https://www.studyinjapan.go.jp/en/planning/academic-fees/",
+        "lastVerifiedOn": "2026-12-10"
+      },
+      {
+        "key": "scholarships",
+        "title": "Scholarships",
+        "contentHtml": "<p>Study in Japan says most scholarships only provide partial support, so you should plan finances that do not depend only on scholarships. Programs it describes:</p>\n<ul>\n<li>Japanese Government (MEXT) Scholarship: has seven types, including research, undergraduate, Japanese studies, college of technology and specialized training college students. Applications are made through a Japanese embassy or through Japanese universities. For example, the undergraduate type lists an age limit of under 25 and 12 years of school education. Embassy openings vary by country, so check announcements from the Japanese embassy in Bangladesh.</li>\n<li>JASSO scholarships: the Honors Scholarship for Privately Financed International Students (48,000 yen a month for most levels, 30,000 yen for Japanese language institutions, per the page). Most students apply through their school after arriving, and some EJU high scorers may be selected as reservation holders beforehand.</li>\n<li>Local government, international association, private foundation and school scholarships or tuition reductions, mostly applied for after arrival.</li>\n</ul>\n<p>Eligibility, nationality and age rules apply and selection is competitive. Read <a href=\"https://www.studyinjapan.go.jp/en/planning/scholarships/about-scholarships/\">Overview of Scholarships</a>.</p>",
+        "officialSourceUrl": "https://www.studyinjapan.go.jp/en/planning/scholarships/about-scholarships/",
+        "lastVerifiedOn": "2026-12-10"
+      },
+      {
+        "key": "application-process",
+        "title": "Application process step by step",
+        "contentHtml": "<p>Study in Japan's seven-step flowchart suggests:</p>\n<ol>\n<li>Information gathering: check language skills and fees; attend Study in Japan fairs if possible.</li>\n<li>School selection: about 12 months before study, request school information and application forms.</li>\n<li>Take required tests, such as JLPT, EJU, TOEFL or IELTS.</li>\n<li>Apply to the school: about 6 to 9 months before study, send documents and pay the examination fee.</li>\n<li>Take the application screening, interview or entrance examination. You may need to come to Japan, so check early.</li>\n<li>Enrolment: receive the letter of admission, pay tuition and arrange accommodation.</li>\n<li>Prepare to travel: after the COE is issued, apply for a visa at the embassy; arrange flights and insurance.</li>\n</ol>\n<p>The site warns that some study abroad brokers charge excessive fees or give wrong information, including suggesting forged documents or rushing applications. Choose any adviser carefully. See the <a href=\"https://www.studyinjapan.go.jp/en/planning/flow-chart/\">Flowchart</a>.</p>",
+        "officialSourceUrl": "https://www.studyinjapan.go.jp/en/planning/flow-chart/",
+        "lastVerifiedOn": "2026-12-10"
+      },
+      {
+        "key": "visa-guidance",
+        "title": "Student visa and residence status",
+        "contentHtml": "<p>Study in Japan says foreign nationals must apply for and be issued a visa before entering Japan. For study at universities, junior colleges, colleges of technology, specialized training colleges or Japanese language schools, the status of residence is 'Student'. The period of stay is decided by the Minister of Justice for each applicant, not exceeding 4 years and 3 months.</p>\n<p>The usual order is: a school applies for a COE, then you apply for a visa at the Japanese embassy or consulate, then you enter Japan. When you arrive you may be given a residence card. You must register your address at your municipal office within 14 days, and join National Health Insurance if you will stay three months or more.</p>\n<ul>\n<li>Extend your stay before it expires, usually from three months before the expiry.</li>\n<li>Staying beyond the authorised period can lead to serious penalties or deportation.</li>\n<li>Dependants may be possible under the 'Dependent' status, but the site recommends bringing them once you are settled.</li>\n</ul>\n<p>Check the Japanese embassy in Bangladesh for visa forms, fees and appointments, because we could not verify those pages. See <a href=\"https://www.studyinjapan.go.jp/en/planning/immigration-procedures/\">Immigration and Students Visas</a>.</p>",
+        "officialSourceUrl": "https://www.studyinjapan.go.jp/en/planning/immigration-procedures/",
+        "lastVerifiedOn": "2026-12-10"
+      },
+      {
+        "key": "financial-requirements",
+        "title": "Financial planning",
+        "contentHtml": "<p>Study in Japan says that when applying for a COE or visa you may be asked to prove you can cover your expenses. Documents can include the financial sponsor's savings balance certificate, income certificate for the past year, and documents identifying the source of funds. Ask your school exactly what it needs.</p>\n<p>For budgeting, Study in Japan cites the JASSO 2023 Lifestyle Survey of Privately-Financed International Students:</p>\n<ul>\n<li>Average total monthly expenditure: about 105,000 yen (excluding study costs).</li>\n<li>Average monthly housing: about 41,000 yen nationally, and about 57,000 yen in Tokyo.</li>\n</ul>\n<p>Rents in Tokyo and other large cities are higher than in rural areas, and commuting costs can also be higher. Remember one-off costs when planning, such as examination fees, airfare, deposits and furniture. The Academic Fees page lists many of them.</p>\n<p>The site says part-time work cannot cover all school and learning costs, so show your family's funding plan clearly. See <a href=\"https://www.studyinjapan.go.jp/en/life/cost-of-living/\">Living Costs and Expenses</a>.</p>",
+        "officialSourceUrl": "https://www.studyinjapan.go.jp/en/life/cost-of-living/",
+        "lastVerifiedOn": "2026-12-10"
+      },
+      {
+        "key": "accommodation",
+        "title": "Accommodation",
+        "contentHtml": "<p>Study in Japan says there are student dormitories run by local governments and universities, but about 70% of international students live in private houses or apartments. It advises starting research as soon as you are accepted, through the school's international student office, online or local real estate agents.</p>\n<ul>\n<li>Dormitories: lower rent and costs, often no security deposit, but limited rooms, rules such as curfews and shared facilities.</li>\n<li>Apartments: more freedom, but you may pay a security deposit (shiki-kin), gratuity money (rei-kin), agent commission and other upfront fees, need a joint guarantor, and buy your own furniture.</li>\n</ul>\n<p>Figures from the JASSO 2023 survey cited by the site: average rent about 41,000 yen nationally and 57,000 yen in Tokyo. As a guideline, the site gives about 28,000 yen for the JASSO Tokyo Japanese Language Education Center dormitory, and says apartments in rural areas may cost 30,000 to 40,000 yen while 60,000 yen is a reasonable target in Tokyo.</p>\n<p>School staff can sometimes act as joint guarantors for international students, and a renters' insurance program exists through JEES. Ask your school. See <a href=\"https://www.studyinjapan.go.jp/en/life/accomodation/\">Accommodation</a>.</p>",
+        "officialSourceUrl": "https://www.studyinjapan.go.jp/en/life/accomodation/",
+        "lastVerifiedOn": "2026-12-10"
+      },
+      {
+        "key": "student-life",
+        "title": "Student life",
+        "contentHtml": "<p>Study in Japan shows what daily life involves for international students:</p>\n<ul>\n<li>Health insurance: foreign residents staying three months or more must join National Health Insurance (Kokuho). Premiums depend on the previous year's income, which you must declare, and it covers 70% of costs.</li>\n<li>Extra insurance: your school will explain accident and liability plans, and student accident insurance (Gakkensai) is used by most schools.</li>\n<li>Local support: municipal governments offer services such as homestay, events and scholarships, and a Daily Life Support Portal for Foreign Nationals exists.</li>\n<li>Community: Study in Japan also has student stories and alumni association pages.</li>\n</ul>\n<p>The accommodation page reminds students to be considerate of neighbours about noise and to follow Japan's strict garbage separation rules. Part-time work is allowed only with permission and within strict limits (see the Part-time work section).</p>\n<p>See <a href=\"https://www.studyinjapan.go.jp/en/life/insurance/\">Insurance</a> and <a href=\"https://www.studyinjapan.go.jp/en/life/govt-support/\">Finding Municipal Support</a>.</p>",
+        "officialSourceUrl": "https://www.studyinjapan.go.jp/en/life/insurance/",
+        "lastVerifiedOn": "2026-12-10"
+      },
+      {
+        "key": "post-study-opportunities",
+        "title": "After your studies",
+        "contentHtml": "<p>Study in Japan says the hiring of international students is increasing, but that it is not easy for an international student to be hired in Japan. Plan your career carefully and do not assume a job after graduation.</p>\n<p>What the site explains:</p>\n<ul>\n<li>To work full-time, you must change your status of residence from 'Student' to one that allows full-time work, such as Specialist in Humanities or International Services, or Engineer. This is filed at a regional immigration bureau, with documents from you, your employer and your university.</li>\n<li>If your job is not decided by graduation, you may be able to change to 'Designated Activities' to keep looking for work for up to one year (six months, extendable once for a maximum of one year), subject to the authorities' decision.</li>\n<li>The Ministry of Health, Labour and Welfare runs Employment Service Centers for Foreigners in Tokyo, Nagoya and Osaka, offering career guidance, internships and interview meetings.</li>\n</ul>\n<p>Past students quoted on Study in Japan say everyday Japanese helps with finding a job. Check requirements with the immigration authorities. See <a href=\"https://www.studyinjapan.go.jp/en/work-in-japan/immigration-procedures/\">Changing Status of Residence</a> and <a href=\"https://www.studyinjapan.go.jp/en/work-in-japan/employment/\">Employment in Japan</a>.</p>",
+        "officialSourceUrl": "https://www.studyinjapan.go.jp/en/work-in-japan/immigration-procedures/",
+        "lastVerifiedOn": "2026-12-10"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Do I need to speak Japanese to study in Japan?",
+        "answerHtml": "<p>It depends on the program. Study in Japan says classes at Japanese universities are generally in Japanese, so you would need JLPT N1 or N2 plus an EJU Japanese score of at least 250 for Japanese-taught programs. Some universities and graduate schools offer degree programs taught fully in English. Availability varies, so verify each program with the school.</p>"
+      },
+      {
+        "question": "How many hours can I work part-time?",
+        "answerHtml": "<p>You must first get permission to engage in activities other than that permitted under your status of residence. The site says work must be within 28 hours a week, up to eight hours a day during long school holidays, must not harm your studies and must not be in adult entertainment businesses. Breaking the rules can lead to punishment and deportation.</p>"
+      },
+      {
+        "question": "What is a Certificate of Eligibility (COE)?",
+        "answerHtml": "<p>It is a document issued by Japanese immigration authorities before you enter Japan, showing you meet the landing conditions for your activity. For students it is usually applied for in Japan by the school as your proxy. After it is issued, you apply for a visa at a Japanese embassy or consulate. Contact your school for what it needs.</p>"
+      },
+      {
+        "question": "How much are tuition fees in Japan?",
+        "answerHtml": "<p>Study in Japan gives approximate first-year admission and tuition averages, for example about 820,000 yen at national universities and about 1,300,000 yen at private universities (excluding medical, dental and pharmaceutical programs). Fees vary by school and course, so check each school's page. See the <a href=\"https://www.studyinjapan.go.jp/en/planning/academic-fees/\">Academic Fees page</a>.</p>"
+      },
+      {
+        "question": "Can I get a MEXT scholarship from Bangladesh?",
+        "answerHtml": "<p>MEXT scholarships are applied for through a Japanese embassy or through Japanese universities, and openings and rules vary by country. Check announcements from the Japanese embassy in Bangladesh and the current application guidelines. Selection is competitive and nothing is guaranteed.</p>"
+      },
+      {
+        "question": "Can I take the EJU exam in Bangladesh?",
+        "answerHtml": "<p>At the time of reading, the EJU overseas locations listed on Study in Japan did not include Bangladesh. Check the current EJU information and ask your schools whether they accept other evidence or offer prearrival admission.</p>"
+      },
+      {
+        "question": "Do I need health insurance in Japan?",
+        "answerHtml": "<p>Study in Japan says foreign residents staying three months or more must join National Health Insurance, which covers 70% of medical costs so you pay 30%. You register at your municipal office after resident registration. Your school will also explain extra accident and liability insurance.</p>"
+      },
+      {
+        "question": "Can I work in Japan after graduating?",
+        "answerHtml": "<p>Study in Japan says it is not easy for an international student to be hired in Japan. You must change your status of residence from Student to one that allows full-time work. If you do not have a job yet, you may be able to change to Designated Activities for job hunting for up to one year, subject to the authorities' decision.</p>"
+      }
+    ],
+    "seo": {
+      "title": "Study in Japan for Bangladeshi Students | EduGate",
+      "description": "Guide for Bangladeshi students to study in Japan: Japanese and English programs, EJU, COE, 28-hour part-time rule, tuition costs and scholarships."
+    }
+  }
+]

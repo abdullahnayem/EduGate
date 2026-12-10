@@ -1,0 +1,54 @@
+name: Deploy
+
+# Manual, protected deployment. Configure a GitHub Environment named "production" with required reviewers.
+# Required secrets (Settings -> Environments -> production): DEPLOY_HOST, DEPLOY_USER, DEPLOY_SSH_KEY, DEPLOY_PATH
+# The server holds the real `.env` (never in git). This workflow only ships code and restarts containers.
+on:
+  workflow_dispatch:
+    inputs:
+      ref:
+        description: "Git ref (branch, tag or SHA) to deploy"
+        required: true
+        default: main
+
+permissions:
+  contents: read
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment: production
+    concurrency: { group: production-deploy, cancel-in-progress: false }
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: "${{ inputs.ref }}" }
+      - name: Configure SSH
+        env:
+          KEY: ${{ secrets.DEPLOY_SSH_KEY }}
+          HOST: ${{ secrets.DEPLOY_HOST }}
+        run: |
+          install -m 700 -d ~/.ssh
+          printf '%s\n' "$KEY" > ~/.ssh/id_deploy && chmod 600 ~/.ssh/id_deploy
+          ssh-keyscan -H "$HOST" >> ~/.ssh/known_hosts
+      - name: Sync repository to server
+        env:
+          HOST: ${{ secrets.DEPLOY_HOST }}
+          USER: ${{ secrets.DEPLOY_USER }}
+          DIR: ${{ secrets.DEPLOY_PATH }}
+        run: |
+          rsync -az --delete -e "ssh -i ~/.ssh/id_deploy" \
+            --exclude '.git' --exclude '.env' --exclude 'node_modules' --exclude 'infrastructure/nginx/certs' \
+            ./ "$USER@$HOST:$DIR/"
+      - name: Build, migrate and restart
+        env:
+          HOST: ${{ secrets.DEPLOY_HOST }}
+          USER: ${{ secrets.DEPLOY_USER }}
+          DIR: ${{ secrets.DEPLOY_PATH }}
+        run: |
+          ssh -i ~/.ssh/id_deploy "$USER@$HOST" "cd '$DIR' && docker compose build && docker compose up -d --remove-orphans --wait && docker compose ps"
+      - name: Smoke test
+        env:
+          URL: ${{ vars.PUBLIC_SITE_URL }}
+        run: |
+          test -n "$URL" || { echo "Set repository variable PUBLIC_SITE_URL to enable the smoke test"; exit 0; }
+          curl -fsS --retry 5 --retry-delay 5 "$URL/api/v1/destinations" | grep -q '"success":true'

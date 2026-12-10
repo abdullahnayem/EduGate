@@ -1,0 +1,52 @@
+# Production profile. Certificates come from Let's Encrypt on the host (see docs/PRODUCTION_DEPLOYMENT.md):
+#   /etc/letsencrypt/live/${PUBLIC_DOMAIN}/{fullchain,privkey}.pem  (covers apex + www)
+#   /etc/letsencrypt/live/${ADMIN_DOMAIN}/{fullchain,privkey}.pem
+upstream edugate_api   { server api:8080;   keepalive 16; }
+upstream edugate_web   { server web:3000;   keepalive 16; }
+upstream edugate_admin { server admin:3001; keepalive 16; }
+
+ssl_protocols TLSv1.2 TLSv1.3;
+ssl_prefer_server_ciphers off;
+ssl_session_cache shared:SSL:10m;
+ssl_session_timeout 1d;
+ssl_session_tickets off;
+
+# ---- HTTP: ACME challenges + redirect everything else to HTTPS ----
+server {
+  listen 80 default_server;
+  server_name ${PUBLIC_DOMAIN} www.${PUBLIC_DOMAIN} ${ADMIN_DOMAIN};
+  location /.well-known/acme-challenge/ { root /var/www/certbot; }
+  location / { return 301 https://$host$request_uri; }
+}
+
+# ---- www -> apex ----
+server {
+  listen 443 ssl;
+  http2 on;
+  server_name www.${PUBLIC_DOMAIN};
+  ssl_certificate     /etc/letsencrypt/live/${PUBLIC_DOMAIN}/fullchain.pem;
+  ssl_certificate_key /etc/letsencrypt/live/${PUBLIC_DOMAIN}/privkey.pem;
+  return 301 https://${PUBLIC_DOMAIN}$request_uri;
+}
+
+# ---- Public website ----
+server {
+  listen 443 ssl default_server;
+  http2 on;
+  server_name ${PUBLIC_DOMAIN};
+  ssl_certificate     /etc/letsencrypt/live/${PUBLIC_DOMAIN}/fullchain.pem;
+  ssl_certificate_key /etc/letsencrypt/live/${PUBLIC_DOMAIN}/privkey.pem;
+  add_header Strict-Transport-Security "max-age=31536000; includeSubDomains" always;
+  include /etc/nginx/snippets/public-locations.inc;
+}
+
+# ---- Admin dashboard ----
+server {
+  listen 443 ssl;
+  http2 on;
+  server_name ${ADMIN_DOMAIN};
+  ssl_certificate     /etc/letsencrypt/live/${ADMIN_DOMAIN}/fullchain.pem;
+  ssl_certificate_key /etc/letsencrypt/live/${ADMIN_DOMAIN}/privkey.pem;
+  add_header Strict-Transport-Security "max-age=31536000; includeSubDomains" always;
+  include /etc/nginx/snippets/admin-locations.inc;
+}

@@ -1,0 +1,15 @@
+**/bin
+**/obj
+**/node_modules
+**/.next
+**/.git
+**/.env
+**/.env.*
+!**/.env.example
+**/storage
+**/*.log
+.github
+docs
+e2e
+frontend
+infrastructure
