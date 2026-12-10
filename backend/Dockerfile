@@ -1,7 +1,7 @@
 # syntax=docker/dockerfile:1.7
 # Build context MUST be the repository root (the API image bundles /database/seed):
 #   docker build -f backend/Dockerfile -t edugate-api .
-FROM mcr.microsoft.com/dotnet/sdk:10.0 AS build
+FROM mcr.microsoft.com/dotnet/sdk:11.0 AS build
 WORKDIR /src
 COPY backend/EduGate.sln backend/
 COPY backend/src/EduGate.Domain/EduGate.Domain.csproj backend/src/EduGate.Domain/
