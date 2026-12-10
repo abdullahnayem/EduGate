@@ -14,7 +14,7 @@ COPY database/seed database/seed
 RUN dotnet publish backend/src/EduGate.API/EduGate.API.csproj -c Release -o /out --no-restore /p:UseAppHost=false
 
 # Debian-based runtime (SkiaSharp native assets need glibc); runs as the non-root `app` user.
-FROM mcr.microsoft.com/dotnet/aspnet:10.0 AS runtime
+FROM mcr.microsoft.com/dotnet/aspnet:11.0 AS runtime
 WORKDIR /app
 ENV ASPNETCORE_URLS=http://+:8080 \
     ASPNETCORE_ENVIRONMENT=Production \
