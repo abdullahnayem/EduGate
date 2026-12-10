@@ -30,7 +30,7 @@ jobs:
       EDUGATE_TEST_SQL: "Server=localhost,1433;User Id=sa;Password=Ci!Passw0rd-not-a-secret-9x;TrustServerCertificate=True"
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/setup-dotnet@v4
+      - uses: actions/setup-dotnet@v6
         with: { dotnet-version: "10.0.x" }
       - run: dotnet restore backend/EduGate.sln
       - run: dotnet build backend/EduGate.sln -c Release --no-restore -warnaserror:CS8600,CS8602,CS8603,CS8604
