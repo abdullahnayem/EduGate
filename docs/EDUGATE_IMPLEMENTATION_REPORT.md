@@ -65,12 +65,14 @@ Destination pages (UK 18, Australia 17, Japan 21 sections; 8 FAQs each) were dra
 8. Choose a **licence** (none chosen yet).
 
 ## 7. GitHub
-Target: `https://github.com/abdullahnayem/EduGate.git`, branch `main`. Status is recorded below after the push is performed and verified.
-
 | Item | Value |
 |---|---|
-| Repository | https://github.com/abdullahnayem/EduGate |
+| Repository | https://github.com/abdullahnayem/EduGate (public) |
 | Branch | `main` |
-| Latest commit | _pending_ |
-| Push verified | _pending_ |
-| Secrets check | _pending_ |
+| Initial commit | `1b6c556eed0c747aa7b34bda0221e1c5772fc210` — "Initial commit: Complete EduGate International platform" |
+| Push | Succeeded (`git push -u origin main`); the remote was empty, so nothing was overwritten and no force-push was used |
+| Verification | `git ls-remote` and the GitHub API both report `main` at the same SHA as the local commit; 312 files present at the repository root (`backend`, `frontend`, `database`, `infrastructure`, `e2e`, `docs`, `docker-compose.yml`, `.env.example`, `README.md`, `.github`) |
+| Secrets check | Staged diff reviewed before committing: no `.env` files (only `.env.example` placeholders), no keys/certificates/backups/`node_modules`/`bin`/`obj`/`.next`; the local dev SQL/JWT/admin values were searched for in the index and not found. The only password-like strings are throw-away test fixtures (`*.Tests`, CI workflow) for ephemeral containers. No credentials were requested or stored for GitHub (the existing `gh` login was used) |
+| Not done | No GitHub Actions run has been observed yet; the first CI run may need fixes (see `docs/TESTING_REPORT.md`) |
+
+Remaining deployment requirements: see §6 and `docs/PRODUCTION_DEPLOYMENT.md`. This report was updated in a follow-up commit (the commit hash cannot be written into the commit it describes).
