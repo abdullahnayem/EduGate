@@ -59,7 +59,7 @@ public static class DependencyInjection
 
         s.AddIdentityCore<ApplicationUser>(o =>
         {
-            o.Password.RequiredLength = 12; o.Password.RequireDigit = true; o.Password.RequireLowercase = true; o.Password.RequireUppercase = true; o.Password.RequireNonAlphanumeric = true; o.Password.RequiredUniqueChars = 5;
+            o.Password.RequiredLength = 6; o.Password.RequireDigit = false; o.Password.RequireLowercase = false; o.Password.RequireUppercase = false; o.Password.RequireNonAlphanumeric = false; o.Password.RequiredUniqueChars = 1;
             o.Lockout.AllowedForNewUsers = true; o.Lockout.MaxFailedAccessAttempts = 5; o.Lockout.DefaultLockoutTimeSpan = TimeSpan.FromMinutes(15);
             o.User.RequireUniqueEmail = true;
             o.Tokens.PasswordResetTokenProvider = TokenOptions.DefaultProvider;

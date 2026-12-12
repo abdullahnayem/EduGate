@@ -11,16 +11,11 @@ import { Input } from "@/components/ui/form";
 import { ApiError, errorMessage, resetPassword } from "@/lib/api";
 import { AuthCard } from "./auth-card";
 
-// Mirrors the server policy (ASP.NET Identity): 12+ chars, upper, lower, digit, symbol, 5+ distinct characters.
+// Mirrors the server policy (ASP.NET Identity): 6+ characters, no other rules.
 const schema = z.object({
   newPassword: z.string()
-    .min(12, "Use at least 12 characters.")
-    .max(200, "Use at most 200 characters.")
-    .regex(/[a-z]/, "Include a lowercase letter.")
-    .regex(/[A-Z]/, "Include an uppercase letter.")
-    .regex(/[0-9]/, "Include a number.")
-    .regex(/[^A-Za-z0-9]/, "Include a symbol such as ! or #.")
-    .refine((v) => new Set(v).size >= 5, "Use at least 5 different characters."),
+    .min(6, "Use at least 6 characters.")
+    .max(200, "Use at most 200 characters."),
   confirm: z.string(),
 }).refine((v) => v.newPassword === v.confirm, { path: ["confirm"], message: "Passwords do not match." });
 type Values = z.infer<typeof schema>;
@@ -69,7 +64,7 @@ export function ResetForm() {
               {formError} <Link href="/forgot-password" className="font-semibold underline">Request a new link</Link>
             </div>
           )}
-          <Input label="New password" type="password" autoComplete="new-password" autoFocus hint="At least 12 characters with upper and lower case letters, a number and a symbol." error={errors.newPassword?.message} {...register("newPassword")} />
+          <Input label="New password" type="password" autoComplete="new-password" autoFocus hint="At least 6 characters." error={errors.newPassword?.message} {...register("newPassword")} />
           <Input label="Confirm new password" type="password" autoComplete="new-password" error={errors.confirm?.message} {...register("confirm")} />
           <Button type="submit" loading={isSubmitting} className="w-full">Set new password</Button>
         </form>
