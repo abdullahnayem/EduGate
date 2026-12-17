@@ -10,7 +10,7 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
-    "@hookform/resolvers": "^7.0.13",
+    "@hookform/resolvers": "^7.0.18",
     "clsx": "^2.1.1",
     "framer-motion": "^15.0.2",
     "lucide-react": "^1.89.0",
